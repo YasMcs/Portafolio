@@ -3,155 +3,797 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yasleb Belén Macías Sánchez | Portfolio</title>
+    <title>Yasleb Belén Macías Sánchez | Creative Dev Portfolio</title>
     
-    <!-- Enlace a tu archivo CSS externo -->
+    <!-- Archivo CSS Principal -->
     <link rel="stylesheet" href="style.css">
     
-    <!-- Librería externa para Iconos de Tecnologías (Devicon) -->
+    <!-- Iconos de Tecnologías (Devicon) -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     
-    <!-- NUEVAS FUENTES: Comfortaa (Títulos burbuja/amigables) y Nunito (Texto suave/sofisticado) -->
+    <!-- Google Fonts: Plus Jakarta Sans, Syne y Bricolage Grotesque -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Syne:wght@800&family=Bricolage+Grotesque:wght@800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- Navegación -->
+    <!-- PRELOADER DIVERTIDO DE CUADERNO DE BOCETOS -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-visual">
+                <svg viewBox="0 0 100 100" width="80" height="80">
+                    <rect x="20" y="15" width="60" height="70" rx="6" fill="#ffffff" stroke="#2b2738" stroke-width="4" />
+                    <!-- Espirales del cuaderno -->
+                    <circle cx="20" cy="28" r="4" fill="#faf9f6" stroke="#2b2738" stroke-width="3" />
+                    <circle cx="20" cy="42" r="4" fill="#faf9f6" stroke="#2b2738" stroke-width="3" />
+                    <circle cx="20" cy="56" r="4" fill="#faf9f6" stroke="#2b2738" stroke-width="3" />
+                    <circle cx="20" cy="70" r="4" fill="#faf9f6" stroke="#2b2738" stroke-width="3" />
+                    <!-- Líneas del cuaderno -->
+                    <line x1="32" y1="35" x2="68" y2="35" stroke="#8f7dbf" stroke-width="3" stroke-linecap="round" />
+                    <line x1="32" y1="48" x2="68" y2="48" stroke="#5ea8a6" stroke-width="3" stroke-linecap="round" />
+                    <line x1="32" y1="61" x2="60" y2="61" stroke="#d697b4" stroke-width="3" stroke-linecap="round" />
+                </svg>
+            </div>
+            <div class="preloader-text">yasleb.sketchbook</div>
+            <div class="preloader-terminal" id="preloader-log">> afilando lápices de colores...</div>
+            <div class="preloader-progress-track">
+                <div class="preloader-progress-bar" id="preloader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CAPA DE PEGATINAS (DRAGGABLE STICKERS) -->
+    <div class="sticker-board-layer">
+        <div class="draggable-sticker" style="top: 15%; left: 8%; --rotation: -4deg;">
+            <span>🎨</span> Art & Code <span class="sticker-badge sticker-purple">v3.0</span>
+        </div>
+        <div class="draggable-sticker" style="top: 25%; right: 5%; --rotation: 6deg;">
+            <span>💻</span> SELECT * FROM ideas;
+        </div>
+        <div class="draggable-sticker" style="top: 75%; left: 3%; --rotation: -6deg;">
+            <span>🏫</span> UP Chiapas
+        </div>
+        <div class="draggable-sticker" style="top: 85%; right: 7%; --rotation: 3deg;">
+            <span>✨</span> Mueveme!
+        </div>
+        <div class="draggable-sticker" style="top: 50%; left: 85%; --rotation: -8deg;">
+            <span>💜</span> Muted Vibe
+        </div>
+    </div>
+
+    <!-- NAVEGACIÓN -->
     <nav>
-        <a href="#" class="logo">yas.macias</a>
+        <a href="#" class="logo">yasleb.dev</a>
         <ul>
             <li><a href="#about">sobre mí</a></li>
+            <li><a href="#pixel-playground">lienzo pixel</a></li>
             <li><a href="#projects">ecosistemas</a></li>
-            <li><a href="#skills">superpoderes</a></li>
+            <li><a href="#skills">skills</a></li>
         </ul>
     </nav>
 
-    <!-- Hero / Presentación Principal -->
+    <!-- HERO SECTION -->
     <header>
-        <div class="sparkle-deco">✦</div>
-        <div>
-            <span class="intro-badge">programadora & diseñadora web</span>
-            <h1>Yasleb Belén <br><span>Macías Sánchez</span></h1>
-            <p>Estudiante de Ingeniería de Software en la Universidad Politécnica de Chiapas. Combino de manera fluida la lógica del desarrollo de sistemas con la sensibilidad del arte visual y la ilustración digital.</p>
-            <div class="hero-btns">
-                <a href="#projects" class="btn btn-cyber btn-cyber-main">Ver Proyectos</a>
-                <a href="https://github.com/YasMcs" target="_blank" class="btn btn-cyber btn-cyber-sub">GitHub</a>
+        <div class="hero-layout">
+            <!-- Información Izquierda -->
+            <div>
+                <span class="intro-badge">Ingeniería de Software & Ilustración</span>
+                <h1 class="hero-title" id="hero-title">
+                    <span class="interactive-word">Yasleb</span>
+                    <span class="interactive-word">Belén</span>
+                    <br>
+                    <span class="interactive-word">Macías</span>
+                    <span class="interactive-word" style="color: var(--color-primary);">Sánchez</span>
+                </h1>
+                <p class="hero-desc">
+                    Estudiante de Ingeniería de Software en la Universidad Politécnica de Chiapas. Fusiono la precisión del desarrollo lógico con la sensibilidad del arte y la ilustración digital para crear experiencias interactivas y acogedoras.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-main">Explorar Ecosistemas</a>
+                    <a href="https://github.com/YasMcs" target="_blank" class="btn btn-sub">Mi GitHub ↗</a>
+                </div>
+            </div>
+
+            <!-- Ilustración SVG Derecha -->
+            <div class="avatar-container">
+                <div class="avatar-wrapper">
+                    <!-- Elementos flotantes de decoración -->
+                    <div class="avatar-decor decor-1">🎨</div>
+                    <div class="avatar-decor decor-2">💻</div>
+                    <div class="avatar-decor decor-3">✨</div>
+                    
+                    <svg viewBox="0 0 300 300" width="100%" height="100%">
+                        <!-- Círculo de fondo pastel -->
+                        <circle cx="150" cy="150" r="120" fill="#faf9f6" stroke="#2b2738" stroke-width="4" />
+                        <path d="M50 150 C 50 250, 250 250, 250 150 Z" fill="#b4a7d6" opacity="0.3" />
+                        
+                        <!-- Pelo trasero -->
+                        <path d="M90 160 C70 120, 80 80, 150 70 C220 80, 230 120, 210 160 Z" fill="#6c5b96" stroke="#2b2738" stroke-width="4" />
+                        
+                        <!-- Orejas -->
+                        <circle cx="95" cy="140" r="10" fill="#f7c2aa" stroke="#2b2738" stroke-width="4" />
+                        <circle cx="205" cy="140" r="10" fill="#f7c2aa" stroke="#2b2738" stroke-width="4" />
+
+                        <!-- Cara -->
+                        <path d="M100 130 Q100 190, 150 190 T200 130 Z" fill="#fbd6c6" stroke="#2b2738" stroke-width="4" />
+
+                        <!-- Ojos (Animados con CSS) -->
+                        <g class="avatar-eyes">
+                            <ellipse cx="125" cy="135" rx="6" ry="8" fill="#2b2738" />
+                            <ellipse cx="175" cy="135" rx="6" ry="8" fill="#2b2738" />
+                            <!-- Brillos -->
+                            <circle cx="123" cy="132" r="2" fill="#ffffff" />
+                            <circle cx="173" cy="132" r="2" fill="#ffffff" />
+                        </g>
+                        
+                        <!-- Mejillas sonrosadas -->
+                        <circle cx="115" cy="147" r="8" fill="#e89bb9" opacity="0.6" />
+                        <circle cx="185" cy="147" r="8" fill="#e89bb9" opacity="0.6" />
+
+                        <!-- Gafas (Turquesa Muted) -->
+                        <rect x="108" y="125" width="34" height="24" rx="6" fill="none" stroke="#5ea8a6" stroke-width="5" />
+                        <rect x="158" y="125" width="34" height="24" rx="6" fill="none" stroke="#5ea8a6" stroke-width="5" />
+                        <line x1="142" y1="135" x2="158" y2="135" stroke="#5ea8a6" stroke-width="5" />
+                        <!-- Patillas -->
+                        <line x1="96" y1="133" x2="108" y2="133" stroke="#2b2738" stroke-width="4" />
+                        <line x1="192" y1="133" x2="204" y2="133" stroke="#2b2738" stroke-width="4" />
+
+                        <!-- Sonrisa -->
+                        <path d="M142 160 Q150 168, 158 160" fill="none" stroke="#2b2738" stroke-width="3" stroke-linecap="round" />
+
+                        <!-- Flequillo / Pelo delantero -->
+                        <path d="M90 115 C100 80, 200 80, 210 115 C215 90, 180 85, 150 95 C120 85, 85 90, 90 115 Z" fill="#6c5b96" stroke="#2b2738" stroke-width="4" />
+                        
+                        <!-- Laptop Glow & Base -->
+                        <path d="M110 200 L190 200 L210 240 L90 240 Z" fill="#e6e4dc" stroke="#2b2738" stroke-width="4" />
+                        <!-- Pantalla laptop -->
+                        <rect x="120" y="170" width="60" height="40" rx="4" fill="#faf9f6" stroke="#2b2738" stroke-width="4" />
+                        <path d="M125 175 L175 205 M125 190 L155 205" stroke="#5ea8a6" stroke-width="2" stroke-linecap="round" />
+                        <text x="135" y="187" font-family="monospace" font-size="10" fill="#8f7dbf" font-weight="bold">&lt;/&gt;</text>
+                    </g>
+                    </svg>
+                </div>
             </div>
         </div>
     </header>
 
-    <!-- Sección Sobre Mí (Quien Soy) -->
-    <section class="container" id="about">
-        <h2 class="section-title">quien soy</h2>
-        <div class="scrap-grid">
+    <!-- SECCIÓN: TABLERO DE PIXEL ART (PLAYGROUND) -->
+    <section class="playground-section" id="pixel-playground">
+        <h2 class="section-title">Lienzo Pixel Art</h2>
+        <p class="section-desc">
+            ¡Dibuja algo creativo! Haz clic y arrastra sobre la cuadrícula para pintar. Puedes probar las plantillas predefinidas que unen mi amor por el código y el dibujo pixelado.
+        </p>
+        
+        <div class="pixel-playground">
+            <!-- Cuadrícula -->
+            <div class="pixel-grid-container">
+                <div class="pixel-grid" id="pixel-grid">
+                    <!-- Celdas cargadas dinámicamente por JS -->
+                </div>
+            </div>
             
-            <div class="glass-card">
-                <span class="card-label">trayectoria</span>
+            <!-- Controles -->
+            <div class="pixel-controls">
+                <div class="pixel-palette">
+                    <span class="palette-title">Paleta de colores:</span>
+                    <!-- Swatches de colores suaves -->
+                    <div class="color-swatch active" data-color="#8f7dbf" style="background-color: #8f7dbf;"></div>
+                    <div class="color-swatch" data-color="#5ea8a6" style="background-color: #5ea8a6;"></div>
+                    <div class="color-swatch" data-color="#d697b4" style="background-color: #d697b4;"></div>
+                    <div class="color-swatch" data-color="#e4c77c" style="background-color: #e4c77c;"></div>
+                    <div class="color-swatch" data-color="#2b2738" style="background-color: #2b2738;"></div>
+                    <div class="color-swatch" data-color="#ffffff" style="background-color: #ffffff; border-style: dashed;" title="Borrador"></div>
+                </div>
+
+                <div class="pixel-templates">
+                    <span>Cargar dibujo rápido:</span>
+                    <div class="template-btn-grid">
+                        <button class="btn btn-sm btn-sub" onclick="loadTemplate('heart')">💜 Corazón</button>
+                        <button class="btn btn-sm btn-sub" onclick="loadTemplate('star')">⭐ Estrella</button>
+                        <button class="btn btn-sm btn-sub" onclick="loadTemplate('pc')">💻 Monitor</button>
+                        <button class="btn btn-sm btn-sub" onclick="loadTemplate('yas')">✏️ "YAS"</button>
+                    </div>
+                </div>
+
+                <div class="pixel-actions">
+                    <button class="btn btn-main btn-sm" onclick="clearPixelGrid()">Limpiar Todo</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE MÍ (CUADERNO DE BOCETOS) -->
+    <section class="about-section" id="about">
+        <h2 class="section-title">Sobre Mí</h2>
+        <div class="notebook-sheet">
+            <!-- Anillas decorativas -->
+            <div class="notebook-sheet-spine">
+                <div class="notebook-ring"></div>
+                <div class="notebook-ring"></div>
+                <div class="notebook-ring"></div>
+                <div class="notebook-ring"></div>
+                <div class="notebook-ring"></div>
+                <div class="notebook-ring"></div>
+            </div>
+
+            <!-- Contenido escrito -->
+            <div class="about-intro ruled-lines">
                 <h3>Formación & Enfoque</h3>
-                <p>Estudiante de Ingeniería en TI con una formación técnica en informática. Mi enfoque es combinar la funcionalidad técnica con la creatividad visual para el desarrollo de soluciones tecnológicas dinámicas.</p>
+                <p>
+                    ¡Hola! Soy Yasleb, aunque me gusta que me digan Yas. Me dedico a tejer el lado lógico y ordenado de la ingeniería de software con la plasticidad expresiva de la ilustración digital. 
+                </p>
+                <p>
+                    Estudio en la Universidad Politécnica de Chiapas, donde he desarrollado habilidades de programación y liderazgo tecnológico. Para mí, el frontend no es solo una hoja de estilos limpia; es el lienzo digital interactivo donde los usuarios deben sentirse felices, cómodos y motivados a interactuar.
+                </p>
+                <p>
+                    Me encanta usar paletas de colores suaves y relajantes, formas orgánicas y pequeños detalles de juego e interacción para dotar al software de alma y personalidad propia.
+                </p>
             </div>
 
-            <div class="glass-card">
-                <span class="card-label">detalles</span>
-                <h3>Información</h3>
-                <p><strong>Ubicación:</strong> Chiapa de Corzo, Chiapas, México</p>
-                <p style="margin-top: 0.5rem;"><strong>Educación:</strong> Universidad Politécnica de Chiapas</p>
-                <p style="margin-top: 0.5rem;"><strong>Contacto:</strong> y.macias1802@gmail.com</p>
+            <!-- Foto de perfil en estilo Polaroid -->
+            <div class="details-polaroid">
+                <div class="polaroid-photo">
+                    👩‍💻
+                </div>
+                <div class="polaroid-content">
+                    <div class="detail-line">
+                        <span>Ubicación</span>
+                        <p>Chiapa de Corzo, Chiapas, México</p>
+                    </div>
+                    <div class="detail-line">
+                        <span>Alma Mater</span>
+                        <p>U. Politécnica de Chiapas</p>
+                    </div>
+                    <div class="detail-line">
+                        <span>Contacto</span>
+                        <p>y.macias1802@gmail.com</p>
+                    </div>
+                </div>
             </div>
-
         </div>
     </section>
 
-    <!-- Sección de Proyectos -->
-    <section class="container" id="projects">
-        <h2 class="section-title">mis proyectos</h2>
-        <div class="scrap-grid">
+    <!-- ECOSISTEMAS (PROYECTOS) -->
+    <section class="projects-section" id="projects">
+        <h2 class="section-title">Ecosistemas</h2>
+        <p class="section-desc">
+            Haz clic en las pestañas del archivador para cargar los datos técnicos de mis proyectos y ver los registros de la consola simulada.
+        </p>
+
+        <div class="project-workspace">
+            <!-- Pestañas Sidebar -->
+            <div class="project-tabs-sidebar">
+                <div class="sidebar-title">Ecosistemas</div>
+                <button class="project-tab active" data-project="q-lit" style="--tab-color: var(--color-primary)">
+                    <div class="tab-indicator-dot"></div>
+                    Q-LIT
+                </button>
+                <button class="project-tab" data-project="sicali" style="--tab-color: var(--color-accent)">
+                    <div class="tab-indicator-dot"></div>
+                    SICALI
+                </button>
+                <button class="project-tab" data-project="aprendia" style="--tab-color: var(--color-pink)">
+                    <div class="tab-indicator-dot"></div>
+                    AprendIA
+                </button>
+                <button class="project-tab" data-project="robotica" style="--tab-color: var(--color-yellow)">
+                    <div class="tab-indicator-dot"></div>
+                    Robotics 2.4
+                </button>
+                <button class="project-tab" data-project="dif" style="--tab-color: var(--color-primary-light)">
+                    <div class="tab-indicator-dot"></div>
+                    DIF Municipal
+                </button>
+            </div>
+
+            <!-- Contenido del Ecosistema Cargado -->
+            <div class="project-content-area" id="project-content-area">
+                <!-- Se inyecta dinámicamente mediante JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- HABILIDADES (CREATIVE TOOLBOX) -->
+    <section class="skills-section" id="skills">
+        <h2 class="section-title">Skills & Herramientas</h2>
+        <p class="section-desc">
+            Mi caja de herramientas creativas, clasificada por áreas de desarrollo lógico e ilustrativo.
+        </p>
+
+        <div class="skills-shelf">
+            <!-- Frontend -->
+            <div class="skill-tool-card tech-frontend" style="--rot: -2deg;">
+                <div class="skill-icon-wrap"><i class="devicon-html5-plain colored"></i></div>
+                <div>
+                    <span class="skill-category">Frontend</span>
+                    <span class="skill-name">HTML5 / CSS3</span>
+                </div>
+            </div>
             
-            <!-- Q-LIT -->
-            <div class="glass-card">
-                <span class="card-label">ecosistema activo</span>
-                <h3>Q-LIT</h3>
-                <p>Query Laboratory and Integrated Teaching. Entorno interactivo modular enfocado en la simulación y práctica de sentencias SQL a través de un motor avanzado de retroalimentación contextual inteligente por IA.</p>
-                <a href="https://github.com/YasMcs" target="_blank" class="card-action">inspeccionar código ↗</a>
+            <div class="skill-tool-card tech-frontend" style="--rot: 3deg;">
+                <div class="skill-icon-wrap"><i class="devicon-javascript-plain colored"></i></div>
+                <div>
+                    <span class="skill-category">Frontend</span>
+                    <span class="skill-name">JavaScript</span>
+                </div>
             </div>
 
-            <!-- SICALI -->
-            <div class="glass-card">
-                <span class="card-label">proyecto universitario</span>
-                <h3>SICALI</h3>
-                <p>Liderazgo de desarrollo enfocado en el diseño y maquetación de la interfaz utilizando HTML/CSS, y apoyo en la organización de la base de datos MySQL.</p>
-                <a href="https://github.com/YasMcs" target="_blank" class="card-action">ver repositorio ↗</a>
+            <div class="skill-tool-card tech-frontend" style="--rot: -1deg;">
+                <div class="skill-icon-wrap"><i class="devicon-bootstrap-plain colored"></i></div>
+                <div>
+                    <span class="skill-category">Frontend</span>
+                    <span class="skill-name">Bootstrap</span>
+                </div>
             </div>
 
-            <!-- AprendIA -->
-            <div class="glass-card">
-                <span class="card-label">ilustración digital</span>
-                <h3>AprendIA</h3>
-                <p>Creación artística y diseño técnico de ilustraciones digitales para el desarrollo de componentes visuales de la aplicación y cuadernillos didácticos interactivos.</p>
+            <!-- Backend -->
+            <div class="skill-tool-card tech-backend" style="--rot: 4deg;">
+                <div class="skill-icon-wrap"><i class="devicon-php-plain colored"></i></div>
+                <div>
+                    <span class="skill-category">Backend</span>
+                    <span class="skill-name">PHP</span>
+                </div>
             </div>
 
-            <!-- Concurso de Robótica -->
-            <div class="glass-card">
-                <span class="card-label">competencia</span>
-                <h3>Jornada del Conocimiento</h3>
-                <p>Programación básica de sensores en Arduino IDE y uso de piezas VEX para el prototipado funcional durante la competencia estatal de robótica.</p>
+            <div class="skill-tool-card tech-backend" style="--rot: -3deg;">
+                <div class="skill-icon-wrap"><i class="devicon-python-plain colored"></i></div>
+                <div>
+                    <span class="skill-category">Backend</span>
+                    <span class="skill-name">Python</span>
+                </div>
             </div>
 
-            <!-- DIF Municipal -->
-            <div class="glass-card">
-                <span class="card-label">experiencia</span>
-                <h3>DIF Municipal</h3>
-                <p>Diseño y maquetación web de interfaces, cuidando la estructura visual junto al apoyo en el manejo de base de datos MySQL.</p>
+            <div class="skill-tool-card tech-backend" style="--rot: 2deg;">
+                <div class="skill-icon-wrap"><i class="devicon-java-plain colored"></i></div>
+                <div>
+                    <span class="skill-category">Backend</span>
+                    <span class="skill-name">Java</span>
+                </div>
             </div>
 
+            <div class="skill-tool-card tech-backend" style="--rot: -4deg;">
+                <div class="skill-icon-wrap"><i class="devicon-cplusplus-plain colored"></i></div>
+                <div>
+                    <span class="skill-category">Backend</span>
+                    <span class="skill-name">C / C++</span>
+                </div>
+            </div>
+
+            <div class="skill-tool-card tech-backend" style="--rot: 1deg;">
+                <div class="skill-icon-wrap"><i class="devicon-mysql-plain colored"></i></div>
+                <div>
+                    <span class="skill-category">Base de Datos</span>
+                    <span class="skill-name">MySQL</span>
+                </div>
+            </div>
+
+            <!-- Design & Tools -->
+            <div class="skill-tool-card tech-design" style="--rot: -2deg;">
+                <div class="skill-icon-wrap"><i class="devicon-figma-plain colored"></i></div>
+                <div>
+                    <span class="skill-category">Diseño UI/UX</span>
+                    <span class="skill-name">Figma</span>
+                </div>
+            </div>
+
+            <div class="skill-tool-card tech-design" style="--rot: 3deg;">
+                <div class="skill-icon-wrap"><i class="devicon-inkscape-plain colored"></i></div>
+                <div>
+                    <span class="skill-category">Arte Digital</span>
+                    <span class="skill-name">Ilustración</span>
+                </div>
+            </div>
+
+            <div class="skill-tool-card tech-design" style="--rot: -3deg;">
+                <div class="skill-icon-wrap"><i class="devicon-vscode-plain colored"></i></div>
+                <div>
+                    <span class="skill-category">Herramientas</span>
+                    <span class="skill-name">VS Code</span>
+                </div>
+            </div>
+
+            <div class="skill-tool-card tech-design" style="--rot: 2deg;">
+                <div class="skill-icon-wrap"><i class="devicon-arduino-plain colored"></i></div>
+                <div>
+                    <span class="skill-category">Robótica</span>
+                    <span class="skill-name">Arduino IDE</span>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- Sección de Habilidades con Iconos Oficiales -->
-    <section class="container" id="skills">
-        <h2 class="section-title">superpoderes</h2>
-        <div class="glass-card">
-            <span class="card-label">sticker pack</span>
-            <h3>Stack de Herramientas</h3>
-            <p style="margin-bottom: 1.5rem;">Lenguajes de programación, librerías e instrumentos gráficos integrados en mis proyectos de desarrollo de software e ilustración:</p>
-            
-            <div class="sticker-pack">
-                <div class="sticker"><i class="devicon-javascript-plain colored"></i> JavaScript</div>
-                <div class="sticker"><i class="devicon-react-original colored"></i> React</div>
-                <div class="sticker"><i class="devicon-nextdotjs-plain"></i> Next.js</div>
-                <div class="sticker"><i class="devicon-nodejs-plain colored"></i> Node.js</div>
-                <div class="sticker"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</div>
-                <div class="sticker"><i class="devicon-mysql-plain colored"></i> MySQL</div>
-                <div class="sticker"><i class="devicon-html5-plain colored"></i> HTML / CSS</div>
-                <div class="sticker"><i class="devicon-php-plain colored"></i> PHP</div>
-                <div class="sticker"><i class="devicon-kotlin-plain colored"></i> Kotlin</div>
-                <div class="sticker"><i class="devicon-cplusplus-plain colored"></i> C / C++</div>
-                <div class="sticker"><i class="devicon-figma-plain colored"></i> Figma</div>
-                <div class="sticker"><i class="devicon-arduino-plain colored"></i> Arduino IDE</div>
-                <div class="sticker"><i class="devicon-inkscape-plain colored"></i> Ilustración Digital</div>
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-tagline">Construyendo ideas con código y color 🎨💻</div>
+            <div class="social-links">
+                <a href="https://github.com/YasMcs" target="_blank" class="social-btn" title="GitHub"><i class="devicon-github-original"></i></a>
+                <a href="mailto:y.macias1802@gmail.com" class="social-btn" title="Email">✉️</a>
+            </div>
+            <div class="footer-copy">
+                &copy; 2026 Yasleb Belén Macías Sánchez. Chiapa de Corzo, México.
             </div>
         </div>
-    </section>
+    </footer>
 
-    <!-- Script para efecto interactivo 3D sutil en las tarjetas glass -->
+    <!-- Librería externa para Scroll Suave -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+    <!-- LÓGICA INTERACTIVA -->
     <script>
-        const cards = document.querySelectorAll('.glass-card');
-        cards.forEach(card => {
-            card.addEventListener('mousemove', (e) => {
-                const rect = card.getBoundingClientRect();
-                const x = e.clientX - rect.left - (rect.width / 2);
-                const y = e.clientY - rect.top - (rect.height / 2);
-                
-                card.style.transform = `perspective(1000px) rotateX(${-y / 20}deg) rotateY(${x / 20}deg) scale(1.02)`;
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- 0. LENIS SMOOTH SCROLLING ---
+            const lenis = new Lenis({
+                duration: 1.2,
+                easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+                direction: 'vertical',
+                gestureDirection: 'vertical',
+                smooth: true,
+                mouseMultiplier: 1,
+                smoothTouch: false,
+                touchMultiplier: 2,
+                infinite: false,
             });
+
+            function raf(time) {
+                lenis.raf(time);
+                requestAnimationFrame(raf);
+            }
+            requestAnimationFrame(raf);
+
+            // --- 1. PRELOADER ANIMATION ---
+            const barEl = document.getElementById('preloader-bar');
+            const logEl = document.getElementById('preloader-log');
+            const preloader = document.getElementById('preloader');
             
-            card.addEventListener('mouseleave', () => {
-                card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1)';
+            const logSteps = [
+                { limit: 20, text: '> afilando lápices de colores...' },
+                { limit: 40, text: '> cargando cuadrícula de bocetos...' },
+                { limit: 60, text: '> mezclando morados y turquesas...' },
+                { limit: 80, text: '> ordenando pegatinas arrastrables...' },
+                { limit: 95, text: '> inicializando lienzo pixel art...' },
+                { limit: 100, text: '> ¡listo para crear!' }
+            ];
+
+            let progress = 0;
+            const timer = setInterval(() => {
+                progress += 5 + (Math.random() * 8);
+                if (progress >= 100) {
+                    progress = 100;
+                    clearInterval(timer);
+                    barEl.style.width = '100%';
+                    logEl.textContent = '> ¡bienvenido!';
+                    
+                    setTimeout(() => {
+                        document.body.classList.add('loaded');
+                        setTimeout(() => {
+                            preloader.style.display = 'none';
+                        }, 800);
+                    }, 400);
+                } else {
+                    const roundedProgress = Math.floor(progress);
+                    barEl.style.width = `${roundedProgress}%`;
+                    const currentLog = logSteps.find(step => roundedProgress <= step.limit) || logSteps[logSteps.length - 1];
+                    logEl.textContent = currentLog.text;
+                }
+            }, 80);
+
+            // --- 2. PEGASINAS ARRASTRABLES (DRAGGABLE STICKERS) ---
+            const stickers = document.querySelectorAll('.draggable-sticker');
+            stickers.forEach(sticker => {
+                makeDraggable(sticker);
             });
+
+            function makeDraggable(element) {
+                let pos1 = 0, pos2 = 0, pos3 = 0, pos4 = 0;
+                element.onmousedown = dragMouseDown;
+                element.ontouchstart = dragTouchStart;
+
+                function dragMouseDown(e) {
+                    e = e || window.event;
+                    if (e.target.tagName === 'A' || e.target.tagName === 'BUTTON') return;
+                    e.preventDefault();
+                    pos3 = e.clientX;
+                    pos4 = e.clientY;
+                    document.onmouseup = closeDragElement;
+                    document.onmousemove = elementDrag;
+                }
+
+                function dragTouchStart(e) {
+                    if (e.target.tagName === 'A' || e.target.tagName === 'BUTTON') return;
+                    pos3 = e.touches[0].clientX;
+                    pos4 = e.touches[0].clientY;
+                    document.ontouchend = closeDragElement;
+                    document.ontouchmove = elementTouchDrag;
+                }
+
+                function elementDrag(e) {
+                    e = e || window.event;
+                    e.preventDefault();
+                    pos1 = pos3 - e.clientX;
+                    pos2 = pos4 - e.clientY;
+                    pos3 = e.clientX;
+                    pos4 = e.clientY;
+                    element.style.top = (element.offsetTop - pos2) + "px";
+                    element.style.left = (element.offsetLeft - pos1) + "px";
+                }
+
+                function elementTouchDrag(e) {
+                    pos1 = pos3 - e.touches[0].clientX;
+                    pos2 = pos4 - e.touches[0].clientY;
+                    pos3 = e.touches[0].clientX;
+                    pos4 = e.touches[0].clientY;
+                    element.style.top = (element.offsetTop - pos2) + "px";
+                    element.style.left = (element.offsetLeft - pos1) + "px";
+                }
+
+                function closeDragElement() {
+                    document.onmouseup = null;
+                    document.onmousemove = null;
+                    document.ontouchend = null;
+                    document.ontouchmove = null;
+                }
+            }
+
+            // --- 3. LIENZO PIXEL ART INTERACTIVO ---
+            const pixelGrid = document.getElementById('pixel-grid');
+            const totalCells = 12 * 12;
+            let selectedColor = '#8f7dbf'; // Morado suave por defecto
+            let isDrawing = false;
+
+            // Iniciar celdas del pixel grid
+            for (let i = 0; i < totalCells; i++) {
+                const cell = document.createElement('div');
+                cell.className = 'pixel-cell';
+                
+                // Dibujar al hacer click y arrastrar
+                cell.addEventListener('mousedown', (e) => {
+                    e.preventDefault();
+                    isDrawing = true;
+                    cell.style.backgroundColor = selectedColor;
+                });
+                
+                cell.addEventListener('mouseover', () => {
+                    if (isDrawing) {
+                        cell.style.backgroundColor = selectedColor;
+                    }
+                });
+
+                pixelGrid.appendChild(cell);
+            }
+
+            window.addEventListener('mouseup', () => {
+                isDrawing = false;
+            });
+
+            // Soporte para touch/móvil
+            pixelGrid.addEventListener('touchmove', (e) => {
+                e.preventDefault();
+                const touch = e.touches[0];
+                const target = document.elementFromPoint(touch.clientX, touch.clientY);
+                if (target && target.classList.contains('pixel-cell')) {
+                    target.style.backgroundColor = selectedColor;
+                }
+            });
+
+            // Manejo de la paleta
+            const swatches = document.querySelectorAll('.color-swatch');
+            swatches.forEach(swatch => {
+                swatch.addEventListener('click', () => {
+                    swatches.forEach(s => s.classList.remove('active'));
+                    swatch.classList.add('active');
+                    selectedColor = swatch.dataset.color;
+                });
+            });
+
+            // Limpiar rejilla
+            window.clearPixelGrid = function() {
+                const cells = document.querySelectorAll('.pixel-cell');
+                cells.forEach(cell => cell.style.backgroundColor = '#ffffff');
+            };
+
+            // Plantillas de dibujos rápidas (12x12)
+            const templates = {
+                heart: [
+                    0,0,1,1,0,0,0,1,1,0,0,0,
+                    0,1,2,2,1,0,1,2,2,1,0,0,
+                    1,2,2,2,2,1,2,2,2,2,1,0,
+                    1,2,2,2,2,2,2,2,2,2,1,0,
+                    1,2,2,2,2,2,2,2,2,2,1,0,
+                    0,1,2,2,2,2,2,2,2,1,0,0,
+                    0,0,1,2,2,2,2,2,1,0,0,0,
+                    0,0,0,1,2,2,2,1,0,0,0,0,
+                    0,0,0,0,1,2,1,0,0,0,0,0,
+                    0,0,0,0,0,1,0,0,0,0,0,0,
+                    0,0,0,0,0,0,0,0,0,0,0,0,
+                    0,0,0,0,0,0,0,0,0,0,0,0
+                ],
+                star: [
+                    0,0,0,0,0,1,1,0,0,0,0,0,
+                    0,0,0,0,1,3,3,1,0,0,0,0,
+                    0,0,0,0,1,3,3,1,0,0,0,0,
+                    0,1,1,1,1,3,3,1,1,1,1,0,
+                    0,1,3,3,3,3,3,3,3,3,1,0,
+                    0,0,1,3,3,3,3,3,3,1,0,0,
+                    0,0,0,1,3,3,3,3,1,0,0,0,
+                    0,0,0,1,3,3,3,3,1,0,0,0,
+                    0,0,1,3,3,1,1,3,3,1,0,0,
+                    0,1,3,3,1,0,0,1,3,3,1,0,
+                    0,1,1,1,0,0,0,0,1,1,1,0,
+                    0,0,0,0,0,0,0,0,0,0,0,0
+                ],
+                pc: [
+                    0,1,1,1,1,1,1,1,1,1,1,0,
+                    1,4,4,4,4,4,4,4,4,4,4,1,
+                    1,4,0,0,4,4,4,4,0,0,4,1,
+                    1,4,4,4,4,4,4,4,4,4,4,1,
+                    1,4,4,0,0,0,0,0,0,4,4,1,
+                    1,4,4,4,4,4,4,4,4,4,4,1,
+                    0,1,1,1,1,1,1,1,1,1,1,0,
+                    0,0,0,0,1,4,4,1,0,0,0,0,
+                    0,0,0,1,4,4,4,4,1,0,0,0,
+                    0,0,1,1,1,1,1,1,1,1,0,0,
+                    0,0,1,4,4,4,4,4,4,1,0,0,
+                    0,0,1,1,1,1,1,1,1,1,0,0
+                ],
+                yas: [
+                    1,0,1,0,0,1,1,0,0,1,1,1,
+                    1,0,1,0,1,0,0,1,0,1,0,0,
+                    0,1,0,0,1,1,1,1,0,1,1,1,
+                    0,1,0,0,1,0,0,1,0,0,0,1,
+                    0,1,0,0,1,0,0,1,0,1,1,1,
+                    0,0,0,0,0,0,0,0,0,0,0,0,
+                    0,0,0,0,0,1,1,0,0,0,0,0,
+                    0,0,0,0,1,3,3,1,0,0,0,0,
+                    0,0,0,1,3,3,3,3,1,0,0,0,
+                    0,0,0,0,1,3,3,1,0,0,0,0,
+                    0,0,0,0,0,1,1,0,0,0,0,0,
+                    0,0,0,0,0,0,0,0,0,0,0,0
+                ]
+            };
+
+            const colorsMap = {
+                0: '#ffffff', // Fondo
+                1: '#2b2738', // Borde
+                2: '#d697b4', // Rosa
+                3: '#e4c77c', // Amarillo
+                4: '#5ea8a6'  // Turquesa
+            };
+
+            window.loadTemplate = function(name) {
+                clearPixelGrid();
+                const template = templates[name];
+                const cells = document.querySelectorAll('.pixel-cell');
+                template.forEach((colorIdx, cellIdx) => {
+                    cells[cellIdx].style.backgroundColor = colorsMap[colorIdx];
+                });
+            };
+
+            // --- 4. CONTROLADOR DE PROYECTOS (ECOSISTEMAS) ---
+            const projectData = {
+                'q-lit': {
+                    badge: 'Ecosistema Principal / IA',
+                    title: 'Q-LIT',
+                    badgeColor: 'var(--color-primary)',
+                    desc: 'Query Laboratory and Integrated Teaching. Entorno interactivo modular enfocado en la simulación y práctica de sentencias SQL a través de un motor avanzado de retroalimentación contextual inteligente mediante inteligencia artificial.',
+                    command: 'npm run query',
+                    output: 'SELECT feedback FROM ai_engine WHERE query = \'SQL\';',
+                    techs: [
+                        { name: 'HTML5', icon: 'html5' },
+                        { name: 'CSS3', icon: 'css3' },
+                        { name: 'JavaScript', icon: 'javascript' },
+                        { name: 'PHP', icon: 'php' }
+                    ],
+                    link: 'https://github.com/YasMcs'
+                },
+                'sicali': {
+                    badge: 'Liderazgo & Backend',
+                    title: 'SICALI',
+                    badgeColor: 'var(--color-accent)',
+                    desc: 'Liderazgo de desarrollo enfocado en el diseño y maquetación de la interfaz de usuario con HTML/CSS, y soporte en la organización, normalización y consultas de la base de datos MySQL.',
+                    command: 'php db_seed.php',
+                    output: 'db->run("INSERT INTO alumnos VALUES (...)");',
+                    techs: [
+                        { name: 'PHP', icon: 'php' },
+                        { name: 'MySQL', icon: 'mysql' },
+                        { name: 'HTML5', icon: 'html5' },
+                        { name: 'CSS3', icon: 'css3' }
+                    ],
+                    link: 'https://github.com/YasMcs'
+                },
+                'aprendia': {
+                    badge: 'Diseño e Ilustración',
+                    title: 'AprendIA',
+                    badgeColor: 'var(--color-pink)',
+                    desc: 'Creación artística y diseño técnico de ilustraciones digitales integradas en componentes visuales de la aplicación y maquetado de cuadernillos interactivos educativos.',
+                    command: 'inkscape --export-png',
+                    output: '<path fill="var(--color-pink)" d="M50 10 L90 90 Z" />',
+                    techs: [
+                        { name: 'Figma', icon: 'figma' },
+                        { name: 'Inkscape', icon: 'inkscape' }
+                    ],
+                    link: 'https://github.com/YasMcs'
+                },
+                'robotica': {
+                    badge: 'Hardware & IoT',
+                    title: 'Robotics 2.4',
+                    badgeColor: 'var(--color-yellow)',
+                    desc: 'Programación básica de sensores en Arduino IDE y ensamblado físico de piezas VEX para el prototipado y control funcional de hardware en competencias estatales de robótica.',
+                    command: 'arduino --upload',
+                    output: 'void loop() { sensorValue = analogRead(A0); }',
+                    techs: [
+                        { name: 'C / C++', icon: 'cplusplus' },
+                        { name: 'Arduino', icon: 'arduino' }
+                    ],
+                    link: 'https://github.com/YasMcs'
+                },
+                'dif': {
+                    badge: 'Gestión & Base de Datos',
+                    title: 'DIF Municipal',
+                    badgeColor: 'var(--color-primary-light)',
+                    desc: 'Diseño y maquetación web de las interfaces de gestión del DIF Chiapa de Corzo, cuidando la accesibilidad y optimizando el manejo de base de datos MySQL para reportes oficiales.',
+                    command: 'node server.js',
+                    output: 'app.post(\'/api/beneficiarios\', (req, res) => ...);',
+                    techs: [
+                        { name: 'HTML5', icon: 'html5' },
+                        { name: 'CSS3', icon: 'css3' },
+                        { name: 'JavaScript', icon: 'javascript' },
+                        { name: 'MySQL', icon: 'mysql' }
+                    ],
+                    link: 'https://github.com/YasMcs'
+                }
+            };
+
+            const contentArea = document.getElementById('project-content-area');
+            const tabs = document.querySelectorAll('.project-tab');
+
+            function loadProject(key) {
+                const data = projectData[key];
+                
+                // Generar iconos técnicos
+                const techsHTML = data.techs.map(t => `
+                    <span class="tech-tag">
+                        <i class="devicon-${t.icon}-plain colored"></i>
+                        ${t.name}
+                    </span>
+                `).join('');
+
+                contentArea.innerHTML = `
+                    <div class="project-header">
+                        <span class="project-badge" style="background-color: ${data.badgeColor}">${data.badge}</span>
+                        <h3 class="project-title">${data.title}</h3>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-desc">${data.desc}</p>
+                        
+                        <div class="project-terminal">
+                            <div class="terminal-prompt">> yasleb.dev: ~/${data.title.toLowerCase()}</div>
+                            <div class="terminal-code">> running: ${data.command}</div>
+                            <div class="terminal-code" style="color: var(--text-main); font-weight: bold; margin-top: 0.5rem;">${data.output}</div>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <div class="project-techs">
+                            ${techsHTML}
+                        </div>
+                        <a href="${data.link}" target="_blank" class="btn btn-sub btn-project-link">Inspeccionar Código ↗</a>
+                    </div>
+                `;
+            }
+
+            // Listeners de pestañas
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+                    loadProject(tab.dataset.project);
+                });
+            });
+
+            // Cargar primer proyecto por defecto
+            loadProject('q-lit');
         });
     </script>
-
 </body>
 </html>
