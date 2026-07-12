@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yasleb Belén Macías Sánchez | Creative Dev Portfolio</title>
+    <title>Yasleb Belén Macías Sánchez | Portafolio Profesional</title>
     
     <!-- Archivo CSS Principal -->
     <link rel="stylesheet" href="style.css">
@@ -14,51 +14,24 @@
     <!-- Google Fonts: Plus Jakarta Sans, Syne y Bricolage Grotesque -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Syne:wght@800&family=Bricolage+Grotesque:wght@800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Bricolage+Grotesque:wght@700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- PRELOADER DIVERTIDO DE CUADERNO DE BOCETOS -->
-    <div id="preloader">
-        <div class="preloader-content">
-            <div class="preloader-visual">
-                <svg viewBox="0 0 100 100" width="80" height="80">
-                    <rect x="20" y="15" width="60" height="70" rx="6" fill="#ffffff" stroke="#2b2738" stroke-width="4" />
-                    <!-- Espirales del cuaderno -->
-                    <circle cx="20" cy="28" r="4" fill="#faf9f6" stroke="#2b2738" stroke-width="3" />
-                    <circle cx="20" cy="42" r="4" fill="#faf9f6" stroke="#2b2738" stroke-width="3" />
-                    <circle cx="20" cy="56" r="4" fill="#faf9f6" stroke="#2b2738" stroke-width="3" />
-                    <circle cx="20" cy="70" r="4" fill="#faf9f6" stroke="#2b2738" stroke-width="3" />
-                    <!-- Líneas del cuaderno -->
-                    <line x1="32" y1="35" x2="68" y2="35" stroke="#8f7dbf" stroke-width="3" stroke-linecap="round" />
-                    <line x1="32" y1="48" x2="68" y2="48" stroke="#5ea8a6" stroke-width="3" stroke-linecap="round" />
-                    <line x1="32" y1="61" x2="60" y2="61" stroke="#d697b4" stroke-width="3" stroke-linecap="round" />
-                </svg>
-            </div>
-            <div class="preloader-text">yasleb.sketchbook</div>
-            <div class="preloader-terminal" id="preloader-log">> afilando lápices de colores...</div>
-            <div class="preloader-progress-track">
-                <div class="preloader-progress-bar" id="preloader-bar"></div>
-            </div>
-        </div>
+    <!-- ORBES DE LUZ EN SEGUNDO PLANO -->
+    <div class="orbs-container">
+        <div class="gradient-orb orb-purple"></div>
+        <div class="gradient-orb orb-turquoise"></div>
     </div>
 
-    <!-- CAPA DE PEGATINAS (DRAGGABLE STICKERS) -->
-    <div class="sticker-board-layer">
-        <div class="draggable-sticker" style="top: 15%; left: 8%; --rotation: -4deg;">
-            <span>🎨</span> Art & Code <span class="sticker-badge sticker-purple">v3.0</span>
-        </div>
-        <div class="draggable-sticker" style="top: 25%; right: 5%; --rotation: 6deg;">
-            <span>💻</span> SELECT * FROM ideas;
-        </div>
-        <div class="draggable-sticker" style="top: 75%; left: 3%; --rotation: -6deg;">
-            <span>🏫</span> UP Chiapas
-        </div>
-        <div class="draggable-sticker" style="top: 85%; right: 7%; --rotation: 3deg;">
-            <span>✨</span> Mueveme!
-        </div>
-        <div class="draggable-sticker" style="top: 50%; left: 85%; --rotation: -8deg;">
-            <span>💜</span> Muted Vibe
+    <!-- PRELOADER MINIMALISTA -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">yas.dev</div>
+            <div class="preloader-status" id="preloader-log">Cargando portafolio...</div>
+            <div class="preloader-bar-track">
+                <div class="preloader-bar" id="preloader-bar"></div>
+            </div>
         </div>
     </div>
 
@@ -67,9 +40,9 @@
         <a href="#" class="logo">yasleb.dev</a>
         <ul>
             <li><a href="#about">sobre mí</a></li>
-            <li><a href="#pixel-playground">lienzo pixel</a></li>
+            <li><a href="#experience">trayectoria</a></li>
             <li><a href="#projects">ecosistemas</a></li>
-            <li><a href="#skills">skills</a></li>
+            <li><a href="#skills">tecnologías</a></li>
         </ul>
     </nav>
 
@@ -77,327 +50,418 @@
     <header>
         <div class="hero-layout">
             <!-- Información Izquierda -->
-            <div>
-                <span class="intro-badge">Ingeniería de Software & Ilustración</span>
-                <h1 class="hero-title" id="hero-title">
-                    <span class="interactive-word">Yasleb</span>
-                    <span class="interactive-word">Belén</span>
-                    <br>
-                    <span class="interactive-word">Macías</span>
-                    <span class="interactive-word" style="color: var(--color-primary);">Sánchez</span>
+            <div class="reveal">
+                <span class="intro-badge">Ingeniería de Software & Diseño UI/UX</span>
+                <h1 class="hero-title">
+                    Yasleb Belén<br>
+                    <span class="accent">Macías Sánchez</span>
                 </h1>
                 <p class="hero-desc">
-                    Estudiante de Ingeniería de Software en la Universidad Politécnica de Chiapas. Fusiono la precisión del desarrollo lógico con la sensibilidad del arte y la ilustración digital para crear experiencias interactivas y acogedoras.
+                    Desarrolladora Frontend e Ingeniería en Tecnologías de la Información. Construyo interfaces fluidas, ergonómicas y estética en Figma, conectando la solidez de la lógica de software con la armonía del diseño interactivo.
                 </p>
                 <div class="hero-btns">
-                    <a href="#projects" class="btn btn-main">Explorar Ecosistemas</a>
-                    <a href="https://github.com/YasMcs" target="_blank" class="btn btn-sub">Mi GitHub ↗</a>
+                    <a href="#projects" class="btn btn-main">Ver Proyectos</a>
+                    <a href="https://github.com/YasMcs" target="_blank" class="btn btn-sub">
+                        <!-- Icono GitHub SVG -->
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        GitHub ↗
+                    </a>
                 </div>
             </div>
 
-            <!-- Ilustración SVG Derecha -->
-            <div class="avatar-container">
-                <div class="avatar-wrapper">
-                    <!-- Elementos flotantes de decoración -->
-                    <div class="avatar-decor decor-1">🎨</div>
-                    <div class="avatar-decor decor-2">💻</div>
-                    <div class="avatar-decor decor-3">✨</div>
-                    
-                    <svg viewBox="0 0 300 300" width="100%" height="100%">
-                        <!-- Círculo de fondo pastel -->
-                        <circle cx="150" cy="150" r="120" fill="#faf9f6" stroke="#2b2738" stroke-width="4" />
-                        <path d="M50 150 C 50 250, 250 250, 250 150 Z" fill="#b4a7d6" opacity="0.3" />
+            <!-- Visual Abstracto Derecha -->
+            <div class="hero-visual-wrapper reveal reveal-delay-1">
+                <div class="hero-svg-card">
+                    <svg viewBox="0 0 200 200" width="100%" height="100%">
+                        <!-- Líneas finas abstractas (IT/Estructura) -->
+                        <line x1="20" y1="20" x2="180" y2="180" stroke="rgba(43, 39, 56, 0.05)" stroke-width="1.5" />
+                        <line x1="180" y1="20" x2="20" y2="180" stroke="rgba(43, 39, 56, 0.05)" stroke-width="1.5" />
                         
-                        <!-- Pelo trasero -->
-                        <path d="M90 160 C70 120, 80 80, 150 70 C220 80, 230 120, 210 160 Z" fill="#6c5b96" stroke="#2b2738" stroke-width="4" />
+                        <!-- Bloque de desarrollo (Ecosistema Código) -->
+                        <rect x="35" y="45" width="130" height="110" rx="12" fill="none" stroke="var(--color-primary)" stroke-width="2" />
+                        <line x1="35" y1="75" x2="165" y2="75" stroke="var(--color-primary)" stroke-width="1.5" />
                         
-                        <!-- Orejas -->
-                        <circle cx="95" cy="140" r="10" fill="#f7c2aa" stroke="#2b2738" stroke-width="4" />
-                        <circle cx="205" cy="140" r="10" fill="#f7c2aa" stroke="#2b2738" stroke-width="4" />
+                        <!-- Puntos simulando pestañas de código -->
+                        <circle cx="50" cy="60" r="4" fill="var(--color-pink)" />
+                        <circle cx="62" cy="60" r="4" fill="var(--color-yellow)" />
+                        <circle cx="74" cy="60" r="4" fill="var(--color-accent)" />
 
-                        <!-- Cara -->
-                        <path d="M100 130 Q100 190, 150 190 T200 130 Z" fill="#fbd6c6" stroke="#2b2738" stroke-width="4" />
-
-                        <!-- Ojos (Animados con CSS) -->
-                        <g class="avatar-eyes">
-                            <ellipse cx="125" cy="135" rx="6" ry="8" fill="#2b2738" />
-                            <ellipse cx="175" cy="135" rx="6" ry="8" fill="#2b2738" />
-                            <!-- Brillos -->
-                            <circle cx="123" cy="132" r="2" fill="#ffffff" />
-                            <circle cx="173" cy="132" r="2" fill="#ffffff" />
-                        </g>
+                        <!-- Formas orgánicas de diseño/arte -->
+                        <path d="M110 90 C140 70, 160 110, 140 130 C120 150, 80 130, 110 90 Z" fill="rgba(94, 168, 166, 0.25)" />
+                        <circle cx="95" cy="115" r="30" fill="rgba(120, 111, 166, 0.2)" />
                         
-                        <!-- Mejillas sonrosadas -->
-                        <circle cx="115" cy="147" r="8" fill="#e89bb9" opacity="0.6" />
-                        <circle cx="185" cy="147" r="8" fill="#e89bb9" opacity="0.6" />
-
-                        <!-- Gafas (Turquesa Muted) -->
-                        <rect x="108" y="125" width="34" height="24" rx="6" fill="none" stroke="#5ea8a6" stroke-width="5" />
-                        <rect x="158" y="125" width="34" height="24" rx="6" fill="none" stroke="#5ea8a6" stroke-width="5" />
-                        <line x1="142" y1="135" x2="158" y2="135" stroke="#5ea8a6" stroke-width="5" />
-                        <!-- Patillas -->
-                        <line x1="96" y1="133" x2="108" y2="133" stroke="#2b2738" stroke-width="4" />
-                        <line x1="192" y1="133" x2="204" y2="133" stroke="#2b2738" stroke-width="4" />
-
-                        <!-- Sonrisa -->
-                        <path d="M142 160 Q150 168, 158 160" fill="none" stroke="#2b2738" stroke-width="3" stroke-linecap="round" />
-
-                        <!-- Flequillo / Pelo delantero -->
-                        <path d="M90 115 C100 80, 200 80, 210 115 C215 90, 180 85, 150 95 C120 85, 85 90, 90 115 Z" fill="#6c5b96" stroke="#2b2738" stroke-width="4" />
-                        
-                        <!-- Laptop Glow & Base -->
-                        <path d="M110 200 L190 200 L210 240 L90 240 Z" fill="#e6e4dc" stroke="#2b2738" stroke-width="4" />
-                        <!-- Pantalla laptop -->
-                        <rect x="120" y="170" width="60" height="40" rx="4" fill="#faf9f6" stroke="#2b2738" stroke-width="4" />
-                        <path d="M125 175 L175 205 M125 190 L155 205" stroke="#5ea8a6" stroke-width="2" stroke-linecap="round" />
-                        <text x="135" y="187" font-family="monospace" font-size="10" fill="#8f7dbf" font-weight="bold">&lt;/&gt;</text>
-                    </g>
+                        <!-- Gráficas de vectores y nodos -->
+                        <circle cx="110" cy="90" r="3.5" fill="var(--bg-snow)" stroke="var(--color-accent)" stroke-width="2" />
+                        <circle cx="140" cy="130" r="3.5" fill="var(--bg-snow)" stroke="var(--color-primary)" stroke-width="2" />
+                        <line x1="110" y1="90" x2="140" y2="130" stroke="var(--color-primary)" stroke-width="1" stroke-dasharray="3 3" />
                     </svg>
                 </div>
             </div>
         </div>
     </header>
 
-    <!-- SECCIÓN: TABLERO DE PIXEL ART (PLAYGROUND) -->
-    <section class="playground-section" id="pixel-playground">
-        <h2 class="section-title">Lienzo Pixel Art</h2>
-        <p class="section-desc">
-            ¡Dibuja algo creativo! Haz clic y arrastra sobre la cuadrícula para pintar. Puedes probar las plantillas predefinidas que unen mi amor por el código y el dibujo pixelado.
-        </p>
+    <!-- SOBRE MÍ -->
+    <section class="section-container" id="about">
+        <h2 class="section-title reveal">Sobre <span class="accent">Mí</span></h2>
+        <p class="section-subtitle reveal reveal-delay-1">Fusión lógica e identidad profesional</p>
         
-        <div class="pixel-playground">
-            <!-- Cuadrícula -->
-            <div class="pixel-grid-container">
-                <div class="pixel-grid" id="pixel-grid">
-                    <!-- Celdas cargadas dinámicamente por JS -->
-                </div>
+        <div class="about-layout">
+            <div class="about-info reveal">
+                <h3>Aptitudes & Enfoque</h3>
+                <p>
+                    Estudiante de Ingeniería en Tecnologías de la Información con una formación técnica inicial en Informática. Mi enfoque está centrado en el Desarrollo Frontend y Full-Stack, aportando competencias en la arquitectura de componentes y diseño UI/UX.
+                </p>
+                <p>
+                    Tengo experiencia coordinando flujos técnicos y resolviendo problemas de lógica, desde aplicaciones móviles con geolocalización hasta la integración de servicios de IA generativa y la gestión segura de bases de datos relacionales.
+                </p>
+                <p>
+                    Considero que el software debe ser una simbiosis de código eficiente y legibilidad visual, reduciendo la fatiga del usuario final a través de interfaces organizadas y ergonómicas.
+                </p>
             </div>
-            
-            <!-- Controles -->
-            <div class="pixel-controls">
-                <div class="pixel-palette">
-                    <span class="palette-title">Paleta de colores:</span>
-                    <!-- Swatches de colores suaves -->
-                    <div class="color-swatch active" data-color="#8f7dbf" style="background-color: #8f7dbf;"></div>
-                    <div class="color-swatch" data-color="#5ea8a6" style="background-color: #5ea8a6;"></div>
-                    <div class="color-swatch" data-color="#d697b4" style="background-color: #d697b4;"></div>
-                    <div class="color-swatch" data-color="#e4c77c" style="background-color: #e4c77c;"></div>
-                    <div class="color-swatch" data-color="#2b2738" style="background-color: #2b2738;"></div>
-                    <div class="color-swatch" data-color="#ffffff" style="background-color: #ffffff; border-style: dashed;" title="Borrador"></div>
-                </div>
 
-                <div class="pixel-templates">
-                    <span>Cargar dibujo rápido:</span>
-                    <div class="template-btn-grid">
-                        <button class="btn btn-sm btn-sub" onclick="loadTemplate('heart')">💜 Corazón</button>
-                        <button class="btn btn-sm btn-sub" onclick="loadTemplate('star')">⭐ Estrella</button>
-                        <button class="btn btn-sm btn-sub" onclick="loadTemplate('pc')">💻 Monitor</button>
-                        <button class="btn btn-sm btn-sub" onclick="loadTemplate('yas')">✏️ "YAS"</button>
-                    </div>
-                </div>
-
-                <div class="pixel-actions">
-                    <button class="btn btn-main btn-sm" onclick="clearPixelGrid()">Limpiar Todo</button>
+            <!-- Tarjetas de Información Rápida -->
+            <div class="about-cards-sidebar reveal reveal-delay-1">
+                <div class="card-minimalist">
+                    <h4>Datos de Contacto</h4>
+                    <ul class="contact-list">
+                        <li class="contact-item">
+                            <!-- Icono Location SVG -->
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Chiapa de Corzo, Chiapas, México
+                        </li>
+                        <li class="contact-item">
+                            <!-- Icono Phone SVG -->
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            +52 961 607 3698
+                        </li>
+                        <li class="contact-item">
+                            <!-- Icono Mail SVG -->
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            y.macias1802@gmail.com
+                        </li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SOBRE MÍ (CUADERNO DE BOCETOS) -->
-    <section class="about-section" id="about">
-        <h2 class="section-title">Sobre Mí</h2>
-        <div class="notebook-sheet">
-            <!-- Anillas decorativas -->
-            <div class="notebook-sheet-spine">
-                <div class="notebook-ring"></div>
-                <div class="notebook-ring"></div>
-                <div class="notebook-ring"></div>
-                <div class="notebook-ring"></div>
-                <div class="notebook-ring"></div>
-                <div class="notebook-ring"></div>
-            </div>
+    <!-- TRAYECTORIA PROFESIONAL (EXPERIENCIA Y EDUCACIÓN) -->
+    <section class="section-container" id="experience">
+        <h2 class="section-title reveal">Mi <span class="accent">Trayectoria</span></h2>
+        <p class="section-subtitle reveal reveal-delay-1">Experiencia en desarrollo de software moderno y formación académica</p>
 
-            <!-- Contenido escrito -->
-            <div class="about-intro ruled-lines">
-                <h3>Formación & Enfoque</h3>
-                <p>
-                    ¡Hola! Soy Yasleb, aunque me gusta que me digan Yas. Me dedico a tejer el lado lógico y ordenado de la ingeniería de software con la plasticidad expresiva de la ilustración digital. 
-                </p>
-                <p>
-                    Estudio en la Universidad Politécnica de Chiapas, donde he desarrollado habilidades de programación y liderazgo tecnológico. Para mí, el frontend no es solo una hoja de estilos limpia; es el lienzo digital interactivo donde los usuarios deben sentirse felices, cómodos y motivados a interactuar.
-                </p>
-                <p>
-                    Me encanta usar paletas de colores suaves y relajantes, formas orgánicas y pequeños detalles de juego e interacción para dotar al software de alma y personalidad propia.
-                </p>
-            </div>
+        <div class="experience-layout">
+            <!-- Columna Experiencia -->
+            <div class="reveal">
+                <h3 class="about-info h3" style="margin-bottom: 2rem; font-family: var(--font-display); font-size: 1.5rem;">Experiencia Laboral</h3>
+                <div class="timeline">
+                    
+                    <!-- 1. Q-LIT -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-date">Mayo 2026 - Actualidad</span>
+                            <span class="timeline-company">UPChiapas</span>
+                        </div>
+                        <h4 class="timeline-title">Líder de Desarrollo Frontend e Integración — Q-LIT</h4>
+                        <p class="timeline-desc">
+                            Co-diseñé un flujo de ejecución dual para procesar sentencias SQL sobre un servidor MySQL de pruebas usando transacciones de rollback automático para proteger la base de datos de producción (PostgreSQL). Integré la API de Gemini para la generación automática de ejercicios y construí la plataforma reactiva con Next.js y Tailwind CSS optimizada para evitar fatiga visual.
+                        </p>
+                    </div>
 
-            <!-- Foto de perfil en estilo Polaroid -->
-            <div class="details-polaroid">
-                <div class="polaroid-photo">
-                    👩‍💻
+                    <!-- 2. ITSupport -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-date">Enero 2026 - Abril 2026</span>
+                            <span class="timeline-company">UPChiapas</span>
+                        </div>
+                        <h4 class="timeline-title">Líder de Proyecto Frontend — ITSupport</h4>
+                        <p class="timeline-desc">
+                            Coordiné las asignaciones y entregables del equipo para un gestor web de incidencias técnicas en múltiples dependencias. Maqueté la UI completa en React aplicando Tailwind CSS y estructurando componentes reutilizables con alta ergonomía visual.
+                        </p>
+                    </div>
+
+                    <!-- 3. Locus -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-date">Enero 2026 - Abril 2026</span>
+                            <span class="timeline-company">UPChiapas</span>
+                        </div>
+                        <h4 class="timeline-title">Desarrollo Móvil y Liderazgo — Locus</h4>
+                        <p class="timeline-desc">
+                            Programé el rastreo geolocalizado del dispositivo móvil en Kotlin (definiendo rangos de 50 metros para interacción histórica consumiendo la API de OpenStreetMap) y lideré la correcta integración con el backend basado en Node.js, Express y PostgreSQL.
+                        </p>
+                    </div>
+
+                    <!-- 4. Ilustración Digital -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-date">Noviembre 2025 - Actualidad</span>
+                            <span class="timeline-company">UPChiapas</span>
+                        </div>
+                        <h4 class="timeline-title">Diseñadora e Ilustradora Digital — Proyecto AprendIA</h4>
+                        <p class="timeline-desc">
+                            Creación y exportación de ilustraciones vectoriales en Adobe Illustrator dedicadas al material interactivo y cuadernillos didácticos físicos de un programa infantil de alfabetización.
+                        </p>
+                    </div>
+
+                    <!-- 5. SICALI -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-date">Septiembre 2025 - Diciembre 2025</span>
+                            <span class="timeline-company">UPChiapas</span>
+                        </div>
+                        <h4 class="timeline-title">Programadora y Diseñadora Web — Proyecto SICALI</h4>
+                        <p class="timeline-desc">
+                            Dirección y maquetación web de un software de control escolar en Java y MySQL, mejorando significativamente los flujos de experiencia de usuario y organizando bases de datos relacionales.
+                        </p>
+                    </div>
+
+                    <!-- 6. DIF Municipal -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-date">Abril 2024 - Junio 2024</span>
+                            <span class="timeline-company">DIF Municipal Chiapa de Corzo</span>
+                        </div>
+                        <h4 class="timeline-title">Desarrolladora de Software (Prácticas Profesionales)</h4>
+                        <p class="timeline-desc">
+                            Mantenimiento y estructuración de bases de datos administrativas en MySQL vía PhpMyAdmin. Asistí en la maquetación de vistas en VS Code para agilizar procesos internos del personal.
+                        </p>
+                    </div>
+
+                    <!-- 7. Robótica -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-date">Mayo 2024</span>
+                            <span class="timeline-company">Jornada del Conocimiento 2.4</span>
+                        </div>
+                        <h4 class="timeline-title">Desarrolladora de Hardware y Software (Prototipo de Robótica)</h4>
+                        <p class="timeline-desc">
+                            Diseño lógico, cableado de sensores electrónicos y programación en C++ mediante Arduino IDE con piezas VEX bajo escenarios de competencia a tiempo controlado.
+                        </p>
+                    </div>
+
                 </div>
-                <div class="polaroid-content">
-                    <div class="detail-line">
-                        <span>Ubicación</span>
-                        <p>Chiapa de Corzo, Chiapas, México</p>
+            </div>
+
+            <!-- Columna Formación y Logros -->
+            <div class="reveal reveal-delay-1">
+                <h3 class="about-info h3" style="margin-bottom: 2rem; font-family: var(--font-display); font-size: 1.5rem;">Educación & Logros</h3>
+                
+                <div class="timeline" style="margin-bottom: 3.5rem;">
+                    <!-- Educación 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-date">En Curso</span>
+                            <span class="timeline-company">Suchiapa, México</span>
+                        </div>
+                        <h4 class="timeline-title">Ingeniería en Tecnologías de la Información</h4>
+                        <p class="timeline-desc">Universidad Politécnica de Chiapas. Especialización en desarrollo moderno de aplicaciones de software e integración de servicios inteligentes.</p>
                     </div>
-                    <div class="detail-line">
-                        <span>Alma Mater</span>
-                        <p>U. Politécnica de Chiapas</p>
+
+                    <!-- Educación 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-date">Graduación 2024</span>
+                            <span class="timeline-company">Chiapa de Corzo, México</span>
+                        </div>
+                        <h4 class="timeline-title">Técnico en Informática</h4>
+                        <p class="timeline-desc">CONALEP Plantel 022. Bases fundamentales en lógica estructurada, mantenimiento preventivo de redes y modelado relacional de bases de datos.</p>
                     </div>
-                    <div class="detail-line">
-                        <span>Contacto</span>
-                        <p>y.macias1802@gmail.com</p>
+                </div>
+
+                <h3 class="about-info h3" style="margin-bottom: 2rem; font-family: var(--font-display); font-size: 1.5rem;">Logros Destacados</h3>
+                <div class="about-cards-sidebar">
+                    <div class="card-minimalist">
+                        <h4>Desarrollo de Landing Page</h4>
+                        <p style="font-size: 0.95rem; color: var(--text-sub); line-height: 1.6;">
+                            Diseño y programación de un sitio web responsivo con HTML/CSS que implementa funciones asíncronas en JS nativo para desplegar contadores en tiempo real.
+                        </p>
+                    </div>
+                    <div class="card-minimalist">
+                        <h4>Competencia Lingüística</h4>
+                        <p style="font-size: 0.95rem; color: var(--text-sub); line-height: 1.6;">
+                            Español nativo e inglés básico. Capacidad de lectura rápida y comprensión de documentación técnica de software y APIs.
+                        </p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ECOSISTEMAS (PROYECTOS) -->
-    <section class="projects-section" id="projects">
-        <h2 class="section-title">Ecosistemas</h2>
-        <p class="section-desc">
-            Haz clic en las pestañas del archivador para cargar los datos técnicos de mis proyectos y ver los registros de la consola simulada.
-        </p>
+    <!-- VISOR DE PROYECTOS (ECOSISTEMAS) -->
+    <section class="section-container" id="projects">
+        <h2 class="section-title reveal">Ecosistemas <span class="accent">Interactivos</span></h2>
+        <p class="section-subtitle reveal reveal-delay-1">Casos de estudio y demostraciones técnicas</p>
 
-        <div class="project-workspace">
-            <!-- Pestañas Sidebar -->
-            <div class="project-tabs-sidebar">
-                <div class="sidebar-title">Ecosistemas</div>
-                <button class="project-tab active" data-project="q-lit" style="--tab-color: var(--color-primary)">
-                    <div class="tab-indicator-dot"></div>
+        <div class="projects-workspace reveal">
+            <!-- Sidebar de pestañas -->
+            <div class="workspace-sidebar">
+                <div class="workspace-sidebar-title">Ecosistemas</div>
+                <button class="workspace-tab active" data-project="q-lit" style="--tab-color: var(--color-primary)">
+                    <div class="tab-indicator"></div>
                     Q-LIT
                 </button>
-                <button class="project-tab" data-project="sicali" style="--tab-color: var(--color-accent)">
-                    <div class="tab-indicator-dot"></div>
-                    SICALI
+                <button class="workspace-tab" data-project="itsupport" style="--tab-color: var(--color-accent)">
+                    <div class="tab-indicator"></div>
+                    ITSupport
                 </button>
-                <button class="project-tab" data-project="aprendia" style="--tab-color: var(--color-pink)">
-                    <div class="tab-indicator-dot"></div>
+                <button class="workspace-tab" data-project="locus" style="--tab-color: var(--color-pink)">
+                    <div class="tab-indicator"></div>
+                    Locus
+                </button>
+                <button class="workspace-tab" data-project="aprendia" style="--tab-color: var(--color-yellow)">
+                    <div class="tab-indicator"></div>
                     AprendIA
                 </button>
-                <button class="project-tab" data-project="robotica" style="--tab-color: var(--color-yellow)">
-                    <div class="tab-indicator-dot"></div>
-                    Robotics 2.4
-                </button>
-                <button class="project-tab" data-project="dif" style="--tab-color: var(--color-primary-light)">
-                    <div class="tab-indicator-dot"></div>
-                    DIF Municipal
+                <button class="workspace-tab" data-project="sicali" style="--tab-color: var(--color-primary-light)">
+                    <div class="tab-indicator"></div>
+                    SICALI
                 </button>
             </div>
 
-            <!-- Contenido del Ecosistema Cargado -->
-            <div class="project-content-area" id="project-content-area">
-                <!-- Se inyecta dinámicamente mediante JS -->
+            <!-- Contenido del Proyecto -->
+            <div class="workspace-content" id="workspace-content">
+                <!-- Inyectado mediante JavaScript -->
             </div>
         </div>
     </section>
 
-    <!-- HABILIDADES (CREATIVE TOOLBOX) -->
-    <section class="skills-section" id="skills">
-        <h2 class="section-title">Skills & Herramientas</h2>
-        <p class="section-desc">
-            Mi caja de herramientas creativas, clasificada por áreas de desarrollo lógico e ilustrativo.
-        </p>
+    <!-- TECNOLOGÍAS & HABILIDADES -->
+    <section class="section-container" id="skills">
+        <h2 class="section-title reveal">Mi <span class="accent">Toolkit</span></h2>
+        <p class="section-subtitle reveal reveal-delay-1">Tecnologías, lenguajes y herramientas que utilizo en mis desarrollos</p>
 
-        <div class="skills-shelf">
+        <div class="skills-grid reveal">
             <!-- Frontend -->
-            <div class="skill-tool-card tech-frontend" style="--rot: -2deg;">
-                <div class="skill-icon-wrap"><i class="devicon-html5-plain colored"></i></div>
-                <div>
-                    <span class="skill-category">Frontend</span>
-                    <span class="skill-name">HTML5 / CSS3</span>
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-javascript-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>Lenguaje</span>
+                    <p>JavaScript (ES6+)</p>
                 </div>
             </div>
             
-            <div class="skill-tool-card tech-frontend" style="--rot: 3deg;">
-                <div class="skill-icon-wrap"><i class="devicon-javascript-plain colored"></i></div>
-                <div>
-                    <span class="skill-category">Frontend</span>
-                    <span class="skill-name">JavaScript</span>
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-react-original colored"></i></div>
+                <div class="skill-detail">
+                    <span>Librería</span>
+                    <p>React</p>
                 </div>
             </div>
 
-            <div class="skill-tool-card tech-frontend" style="--rot: -1deg;">
-                <div class="skill-icon-wrap"><i class="devicon-bootstrap-plain colored"></i></div>
-                <div>
-                    <span class="skill-category">Frontend</span>
-                    <span class="skill-name">Bootstrap</span>
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-nextjs-original-wordmark colored"></i></div>
+                <div class="skill-detail">
+                    <span>Framework</span>
+                    <p>Next.js</p>
+                </div>
+            </div>
+
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-tailwindcss-original colored"></i></div>
+                <div class="skill-detail">
+                    <span>Estilos</span>
+                    <p>Tailwind CSS</p>
+                </div>
+            </div>
+
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-bootstrap-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>Estilos</span>
+                    <p>Bootstrap</p>
                 </div>
             </div>
 
             <!-- Backend -->
-            <div class="skill-tool-card tech-backend" style="--rot: 4deg;">
-                <div class="skill-icon-wrap"><i class="devicon-php-plain colored"></i></div>
-                <div>
-                    <span class="skill-category">Backend</span>
-                    <span class="skill-name">PHP</span>
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-nodejs-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>Entorno</span>
+                    <p>Node.js</p>
                 </div>
             </div>
 
-            <div class="skill-tool-card tech-backend" style="--rot: -3deg;">
-                <div class="skill-icon-wrap"><i class="devicon-python-plain colored"></i></div>
-                <div>
-                    <span class="skill-category">Backend</span>
-                    <span class="skill-name">Python</span>
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-express-original colored"></i></div>
+                <div class="skill-detail">
+                    <span>API Framework</span>
+                    <p>Express</p>
                 </div>
             </div>
 
-            <div class="skill-tool-card tech-backend" style="--rot: 2deg;">
-                <div class="skill-icon-wrap"><i class="devicon-java-plain colored"></i></div>
-                <div>
-                    <span class="skill-category">Backend</span>
-                    <span class="skill-name">Java</span>
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-spring-original colored"></i></div>
+                <div class="skill-detail">
+                    <span>Framework</span>
+                    <p>Spring Boot</p>
                 </div>
             </div>
 
-            <div class="skill-tool-card tech-backend" style="--rot: -4deg;">
-                <div class="skill-icon-wrap"><i class="devicon-cplusplus-plain colored"></i></div>
-                <div>
-                    <span class="skill-category">Backend</span>
-                    <span class="skill-name">C / C++</span>
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-php-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>Lenguaje</span>
+                    <p>PHP</p>
                 </div>
             </div>
 
-            <div class="skill-tool-card tech-backend" style="--rot: 1deg;">
-                <div class="skill-icon-wrap"><i class="devicon-mysql-plain colored"></i></div>
-                <div>
-                    <span class="skill-category">Base de Datos</span>
-                    <span class="skill-name">MySQL</span>
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-cplusplus-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>Lenguaje</span>
+                    <p>C++</p>
                 </div>
             </div>
 
-            <!-- Design & Tools -->
-            <div class="skill-tool-card tech-design" style="--rot: -2deg;">
-                <div class="skill-icon-wrap"><i class="devicon-figma-plain colored"></i></div>
-                <div>
-                    <span class="skill-category">Diseño UI/UX</span>
-                    <span class="skill-name">Figma</span>
+            <!-- Databases -->
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-postgresql-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>Base de Datos</span>
+                    <p>PostgreSQL</p>
                 </div>
             </div>
 
-            <div class="skill-tool-card tech-design" style="--rot: 3deg;">
-                <div class="skill-icon-wrap"><i class="devicon-inkscape-plain colored"></i></div>
-                <div>
-                    <span class="skill-category">Arte Digital</span>
-                    <span class="skill-name">Ilustración</span>
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-mysql-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>Base de Datos</span>
+                    <p>MySQL</p>
                 </div>
             </div>
 
-            <div class="skill-tool-card tech-design" style="--rot: -3deg;">
-                <div class="skill-icon-wrap"><i class="devicon-vscode-plain colored"></i></div>
-                <div>
-                    <span class="skill-category">Herramientas</span>
-                    <span class="skill-name">VS Code</span>
+            <!-- Tools -->
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-figma-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>UI/UX</span>
+                    <p>Figma</p>
                 </div>
             </div>
 
-            <div class="skill-tool-card tech-design" style="--rot: 2deg;">
-                <div class="skill-icon-wrap"><i class="devicon-arduino-plain colored"></i></div>
-                <div>
-                    <span class="skill-category">Robótica</span>
-                    <span class="skill-name">Arduino IDE</span>
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-postman-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>Testing API</span>
+                    <p>Postman</p>
+                </div>
+            </div>
+
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-androidstudio-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>IDE Móvil</span>
+                    <p>Android Studio</p>
                 </div>
             </div>
         </div>
@@ -406,10 +470,14 @@
     <!-- FOOTER -->
     <footer>
         <div class="footer-content">
-            <div class="footer-tagline">Construyendo ideas con código y color 🎨💻</div>
-            <div class="social-links">
-                <a href="https://github.com/YasMcs" target="_blank" class="social-btn" title="GitHub"><i class="devicon-github-original"></i></a>
-                <a href="mailto:y.macias1802@gmail.com" class="social-btn" title="Email">✉️</a>
+            <div class="footer-logo">yasleb.dev</div>
+            <div class="footer-socials">
+                <a href="https://github.com/YasMcs" target="_blank" class="footer-social-btn" title="GitHub">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+                <a href="mailto:y.macias1802@gmail.com" class="footer-social-btn" title="Email">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </a>
             </div>
             <div class="footer-copy">
                 &copy; 2026 Yasleb Belén Macías Sánchez. Chiapa de Corzo, México.
@@ -444,355 +512,149 @@
 
             // --- 1. PRELOADER ANIMATION ---
             const barEl = document.getElementById('preloader-bar');
-            const logEl = document.getElementById('preloader-log');
             const preloader = document.getElementById('preloader');
             
-            const logSteps = [
-                { limit: 20, text: '> afilando lápices de colores...' },
-                { limit: 40, text: '> cargando cuadrícula de bocetos...' },
-                { limit: 60, text: '> mezclando morados y turquesas...' },
-                { limit: 80, text: '> ordenando pegatinas arrastrables...' },
-                { limit: 95, text: '> inicializando lienzo pixel art...' },
-                { limit: 100, text: '> ¡listo para crear!' }
-            ];
-
             let progress = 0;
             const timer = setInterval(() => {
-                progress += 5 + (Math.random() * 8);
+                progress += 8 + (Math.random() * 12);
                 if (progress >= 100) {
                     progress = 100;
                     clearInterval(timer);
                     barEl.style.width = '100%';
-                    logEl.textContent = '> ¡bienvenido!';
                     
                     setTimeout(() => {
                         document.body.classList.add('loaded');
-                        setTimeout(() => {
-                            preloader.style.display = 'none';
-                        }, 800);
-                    }, 400);
+                    }, 200);
                 } else {
-                    const roundedProgress = Math.floor(progress);
-                    barEl.style.width = `${roundedProgress}%`;
-                    const currentLog = logSteps.find(step => roundedProgress <= step.limit) || logSteps[logSteps.length - 1];
-                    logEl.textContent = currentLog.text;
+                    barEl.style.width = `${Math.floor(progress)}%`;
                 }
-            }, 80);
+            }, 50);
 
-            // --- 2. PEGASINAS ARRASTRABLES (DRAGGABLE STICKERS) ---
-            const stickers = document.querySelectorAll('.draggable-sticker');
-            stickers.forEach(sticker => {
-                makeDraggable(sticker);
-            });
-
-            function makeDraggable(element) {
-                let pos1 = 0, pos2 = 0, pos3 = 0, pos4 = 0;
-                element.onmousedown = dragMouseDown;
-                element.ontouchstart = dragTouchStart;
-
-                function dragMouseDown(e) {
-                    e = e || window.event;
-                    if (e.target.tagName === 'A' || e.target.tagName === 'BUTTON') return;
-                    e.preventDefault();
-                    pos3 = e.clientX;
-                    pos4 = e.clientY;
-                    document.onmouseup = closeDragElement;
-                    document.onmousemove = elementDrag;
-                }
-
-                function dragTouchStart(e) {
-                    if (e.target.tagName === 'A' || e.target.tagName === 'BUTTON') return;
-                    pos3 = e.touches[0].clientX;
-                    pos4 = e.touches[0].clientY;
-                    document.ontouchend = closeDragElement;
-                    document.ontouchmove = elementTouchDrag;
-                }
-
-                function elementDrag(e) {
-                    e = e || window.event;
-                    e.preventDefault();
-                    pos1 = pos3 - e.clientX;
-                    pos2 = pos4 - e.clientY;
-                    pos3 = e.clientX;
-                    pos4 = e.clientY;
-                    element.style.top = (element.offsetTop - pos2) + "px";
-                    element.style.left = (element.offsetLeft - pos1) + "px";
-                }
-
-                function elementTouchDrag(e) {
-                    pos1 = pos3 - e.touches[0].clientX;
-                    pos2 = pos4 - e.touches[0].clientY;
-                    pos3 = e.touches[0].clientX;
-                    pos4 = e.touches[0].clientY;
-                    element.style.top = (element.offsetTop - pos2) + "px";
-                    element.style.left = (element.offsetLeft - pos1) + "px";
-                }
-
-                function closeDragElement() {
-                    document.onmouseup = null;
-                    document.onmousemove = null;
-                    document.ontouchend = null;
-                    document.ontouchmove = null;
-                }
-            }
-
-            // --- 3. LIENZO PIXEL ART INTERACTIVO ---
-            const pixelGrid = document.getElementById('pixel-grid');
-            const totalCells = 12 * 12;
-            let selectedColor = '#8f7dbf'; // Morado suave por defecto
-            let isDrawing = false;
-
-            // Iniciar celdas del pixel grid
-            for (let i = 0; i < totalCells; i++) {
-                const cell = document.createElement('div');
-                cell.className = 'pixel-cell';
-                
-                // Dibujar al hacer click y arrastrar
-                cell.addEventListener('mousedown', (e) => {
-                    e.preventDefault();
-                    isDrawing = true;
-                    cell.style.backgroundColor = selectedColor;
-                });
-                
-                cell.addEventListener('mouseover', () => {
-                    if (isDrawing) {
-                        cell.style.backgroundColor = selectedColor;
+            // --- 2. INTERSECTION OBSERVER (REVEAL-ON-SCROLL) ---
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
                     }
                 });
+            }, { threshold: 0.15 });
 
-                pixelGrid.appendChild(cell);
-            }
+            revealElements.forEach(el => revealObserver.observe(el));
 
-            window.addEventListener('mouseup', () => {
-                isDrawing = false;
-            });
-
-            // Soporte para touch/móvil
-            pixelGrid.addEventListener('touchmove', (e) => {
-                e.preventDefault();
-                const touch = e.touches[0];
-                const target = document.elementFromPoint(touch.clientX, touch.clientY);
-                if (target && target.classList.contains('pixel-cell')) {
-                    target.style.backgroundColor = selectedColor;
-                }
-            });
-
-            // Manejo de la paleta
-            const swatches = document.querySelectorAll('.color-swatch');
-            swatches.forEach(swatch => {
-                swatch.addEventListener('click', () => {
-                    swatches.forEach(s => s.classList.remove('active'));
-                    swatch.classList.add('active');
-                    selectedColor = swatch.dataset.color;
-                });
-            });
-
-            // Limpiar rejilla
-            window.clearPixelGrid = function() {
-                const cells = document.querySelectorAll('.pixel-cell');
-                cells.forEach(cell => cell.style.backgroundColor = '#ffffff');
-            };
-
-            // Plantillas de dibujos rápidas (12x12)
-            const templates = {
-                heart: [
-                    0,0,1,1,0,0,0,1,1,0,0,0,
-                    0,1,2,2,1,0,1,2,2,1,0,0,
-                    1,2,2,2,2,1,2,2,2,2,1,0,
-                    1,2,2,2,2,2,2,2,2,2,1,0,
-                    1,2,2,2,2,2,2,2,2,2,1,0,
-                    0,1,2,2,2,2,2,2,2,1,0,0,
-                    0,0,1,2,2,2,2,2,1,0,0,0,
-                    0,0,0,1,2,2,2,1,0,0,0,0,
-                    0,0,0,0,1,2,1,0,0,0,0,0,
-                    0,0,0,0,0,1,0,0,0,0,0,0,
-                    0,0,0,0,0,0,0,0,0,0,0,0,
-                    0,0,0,0,0,0,0,0,0,0,0,0
-                ],
-                star: [
-                    0,0,0,0,0,1,1,0,0,0,0,0,
-                    0,0,0,0,1,3,3,1,0,0,0,0,
-                    0,0,0,0,1,3,3,1,0,0,0,0,
-                    0,1,1,1,1,3,3,1,1,1,1,0,
-                    0,1,3,3,3,3,3,3,3,3,1,0,
-                    0,0,1,3,3,3,3,3,3,1,0,0,
-                    0,0,0,1,3,3,3,3,1,0,0,0,
-                    0,0,0,1,3,3,3,3,1,0,0,0,
-                    0,0,1,3,3,1,1,3,3,1,0,0,
-                    0,1,3,3,1,0,0,1,3,3,1,0,
-                    0,1,1,1,0,0,0,0,1,1,1,0,
-                    0,0,0,0,0,0,0,0,0,0,0,0
-                ],
-                pc: [
-                    0,1,1,1,1,1,1,1,1,1,1,0,
-                    1,4,4,4,4,4,4,4,4,4,4,1,
-                    1,4,0,0,4,4,4,4,0,0,4,1,
-                    1,4,4,4,4,4,4,4,4,4,4,1,
-                    1,4,4,0,0,0,0,0,0,4,4,1,
-                    1,4,4,4,4,4,4,4,4,4,4,1,
-                    0,1,1,1,1,1,1,1,1,1,1,0,
-                    0,0,0,0,1,4,4,1,0,0,0,0,
-                    0,0,0,1,4,4,4,4,1,0,0,0,
-                    0,0,1,1,1,1,1,1,1,1,0,0,
-                    0,0,1,4,4,4,4,4,4,1,0,0,
-                    0,0,1,1,1,1,1,1,1,1,0,0
-                ],
-                yas: [
-                    1,0,1,0,0,1,1,0,0,1,1,1,
-                    1,0,1,0,1,0,0,1,0,1,0,0,
-                    0,1,0,0,1,1,1,1,0,1,1,1,
-                    0,1,0,0,1,0,0,1,0,0,0,1,
-                    0,1,0,0,1,0,0,1,0,1,1,1,
-                    0,0,0,0,0,0,0,0,0,0,0,0,
-                    0,0,0,0,0,1,1,0,0,0,0,0,
-                    0,0,0,0,1,3,3,1,0,0,0,0,
-                    0,0,0,1,3,3,3,3,1,0,0,0,
-                    0,0,0,0,1,3,3,1,0,0,0,0,
-                    0,0,0,0,0,1,1,0,0,0,0,0,
-                    0,0,0,0,0,0,0,0,0,0,0,0
-                ]
-            };
-
-            const colorsMap = {
-                0: '#ffffff', // Fondo
-                1: '#2b2738', // Borde
-                2: '#d697b4', // Rosa
-                3: '#e4c77c', // Amarillo
-                4: '#5ea8a6'  // Turquesa
-            };
-
-            window.loadTemplate = function(name) {
-                clearPixelGrid();
-                const template = templates[name];
-                const cells = document.querySelectorAll('.pixel-cell');
-                template.forEach((colorIdx, cellIdx) => {
-                    cells[cellIdx].style.backgroundColor = colorsMap[colorIdx];
-                });
-            };
-
-            // --- 4. CONTROLADOR DE PROYECTOS (ECOSISTEMAS) ---
+            // --- 3. PROYECTOS DATA & CONTROLADOR ---
             const projectData = {
                 'q-lit': {
-                    badge: 'Ecosistema Principal / IA',
+                    badge: 'Frontend & Integración IA',
                     title: 'Q-LIT',
                     badgeColor: 'var(--color-primary)',
-                    desc: 'Query Laboratory and Integrated Teaching. Entorno interactivo modular enfocado en la simulación y práctica de sentencias SQL a través de un motor avanzado de retroalimentación contextual inteligente mediante inteligencia artificial.',
-                    command: 'npm run query',
-                    output: 'SELECT feedback FROM ai_engine WHERE query = \'SQL\';',
+                    desc: 'Plataforma interactiva de laboratorios de bases de datos. Co-diseñé un flujo dual que procesa consultas SQL de alumnos en un servidor MySQL de pruebas mediante rollback automático para proteger la base de datos principal PostgreSQL. Integra la API de Gemini para la generación dinámica de retroalimentación.',
+                    command: 'npm run dev',
+                    output: 'Next.js 14 -> server listening on http://localhost:3000',
                     techs: [
-                        { name: 'HTML5', icon: 'html5' },
-                        { name: 'CSS3', icon: 'css3' },
-                        { name: 'JavaScript', icon: 'javascript' },
-                        { name: 'PHP', icon: 'php' }
-                    ],
-                    link: 'https://github.com/YasMcs'
+                        { name: 'Next.js', icon: 'nextjs' },
+                        { name: 'Tailwind CSS', icon: 'tailwindcss' },
+                        { name: 'PostgreSQL', icon: 'postgresql' },
+                        { name: 'MySQL', icon: 'mysql' }
+                    ]
+                },
+                'itsupport': {
+                    badge: 'Liderazgo Frontend',
+                    title: 'ITSupport',
+                    badgeColor: 'var(--color-accent)',
+                    desc: 'Sistema de control de incidencias técnicas en múltiples dependencias. Coordiné las actividades del equipo técnico y diseñé y maqueté la interfaz de usuario completa en React con Tailwind CSS bajo una paleta de colores ergonómica orientada a mitigar la fatiga visual.',
+                    command: 'npm start',
+                    output: 'React App -> compilation successful. Port: 3000',
+                    techs: [
+                        { name: 'React', icon: 'react' },
+                        { name: 'Tailwind CSS', icon: 'tailwindcss' },
+                        { name: 'JavaScript', icon: 'javascript' }
+                    ]
+                },
+                'locus': {
+                    badge: 'Desarrollo Móvil',
+                    title: 'Locus',
+                    badgeColor: 'var(--color-pink)',
+                    desc: 'Aplicación móvil de turismo. Programación de la lógica en Kotlin para rastrear la geolocalización del dispositivo del usuario a un radio de 50 metros para habilitar datos culturales dinámicos mediante OpenStreetMap. Coordiné la integración con el backend de Node.js.',
+                    command: 'gradlew assembleDebug',
+                    output: 'Kotlin Compiler -> BUILD SUCCESSFUL in 14s',
+                    techs: [
+                        { name: 'Android Studio', icon: 'androidstudio' },
+                        { name: 'Node.js', icon: 'nodejs' },
+                        { name: 'PostgreSQL', icon: 'postgresql' }
+                    ]
+                },
+                'aprendia': {
+                    badge: 'Ilustración Digital',
+                    title: 'AprendIA',
+                    badgeColor: 'var(--color-yellow)',
+                    desc: 'Material didáctico ilustrado para programas de alfabetización infantil. Creé y exporté ilustraciones digitales personalizadas utilizando Adobe Illustrator para su integración fluida en la app y cuadernillos de trabajo físicos del proyecto.',
+                    command: 'illustrator --export',
+                    output: 'Exporting vector art -> 12 vector boards exported successfully',
+                    techs: [
+                        { name: 'Figma', icon: 'figma' }
+                    ]
                 },
                 'sicali': {
-                    badge: 'Liderazgo & Backend',
+                    badge: 'Desarrollo Full-Stack',
                     title: 'SICALI',
-                    badgeColor: 'var(--color-accent)',
-                    desc: 'Liderazgo de desarrollo enfocado en el diseño y maquetación de la interfaz de usuario con HTML/CSS, y soporte en la organización, normalización y consultas de la base de datos MySQL.',
-                    command: 'php db_seed.php',
-                    output: 'db->run("INSERT INTO alumnos VALUES (...)");',
+                    badgeColor: 'var(--color-primary-light)',
+                    desc: 'Sistema de control escolar universitario. Lideré el desarrollo del portal web implementando flujos eficaces en HTML, CSS, Java y bases de datos MySQL, optimizando significativamente la experiencia del usuario y tiempos de carga.',
+                    command: 'mvn spring-boot:run',
+                    output: 'Spring Boot -> Application started on port 8080',
                     techs: [
-                        { name: 'PHP', icon: 'php' },
+                        { name: 'Java', icon: 'java' },
                         { name: 'MySQL', icon: 'mysql' },
                         { name: 'HTML5', icon: 'html5' },
                         { name: 'CSS3', icon: 'css3' }
-                    ],
-                    link: 'https://github.com/YasMcs'
-                },
-                'aprendia': {
-                    badge: 'Diseño e Ilustración',
-                    title: 'AprendIA',
-                    badgeColor: 'var(--color-pink)',
-                    desc: 'Creación artística y diseño técnico de ilustraciones digitales integradas en componentes visuales de la aplicación y maquetado de cuadernillos interactivos educativos.',
-                    command: 'inkscape --export-png',
-                    output: '<path fill="var(--color-pink)" d="M50 10 L90 90 Z" />',
-                    techs: [
-                        { name: 'Figma', icon: 'figma' },
-                        { name: 'Inkscape', icon: 'inkscape' }
-                    ],
-                    link: 'https://github.com/YasMcs'
-                },
-                'robotica': {
-                    badge: 'Hardware & IoT',
-                    title: 'Robotics 2.4',
-                    badgeColor: 'var(--color-yellow)',
-                    desc: 'Programación básica de sensores en Arduino IDE y ensamblado físico de piezas VEX para el prototipado y control funcional de hardware en competencias estatales de robótica.',
-                    command: 'arduino --upload',
-                    output: 'void loop() { sensorValue = analogRead(A0); }',
-                    techs: [
-                        { name: 'C / C++', icon: 'cplusplus' },
-                        { name: 'Arduino', icon: 'arduino' }
-                    ],
-                    link: 'https://github.com/YasMcs'
-                },
-                'dif': {
-                    badge: 'Gestión & Base de Datos',
-                    title: 'DIF Municipal',
-                    badgeColor: 'var(--color-primary-light)',
-                    desc: 'Diseño y maquetación web de las interfaces de gestión del DIF Chiapa de Corzo, cuidando la accesibilidad y optimizando el manejo de base de datos MySQL para reportes oficiales.',
-                    command: 'node server.js',
-                    output: 'app.post(\'/api/beneficiarios\', (req, res) => ...);',
-                    techs: [
-                        { name: 'HTML5', icon: 'html5' },
-                        { name: 'CSS3', icon: 'css3' },
-                        { name: 'JavaScript', icon: 'javascript' },
-                        { name: 'MySQL', icon: 'mysql' }
-                    ],
-                    link: 'https://github.com/YasMcs'
+                    ]
                 }
             };
 
-            const contentArea = document.getElementById('project-content-area');
-            const tabs = document.querySelectorAll('.project-tab');
+            const contentEl = document.getElementById('workspace-content');
+            const tabs = document.querySelectorAll('.workspace-tab');
 
-            function loadProject(key) {
+            function displayProject(key) {
                 const data = projectData[key];
                 
-                // Generar iconos técnicos
                 const techsHTML = data.techs.map(t => `
-                    <span class="tech-tag">
+                    <span class="tech-badge-minimal">
                         <i class="devicon-${t.icon}-plain colored"></i>
                         ${t.name}
                     </span>
                 `).join('');
 
-                contentArea.innerHTML = `
-                    <div class="project-header">
-                        <span class="project-badge" style="background-color: ${data.badgeColor}">${data.badge}</span>
-                        <h3 class="project-title">${data.title}</h3>
+                contentEl.innerHTML = `
+                    <div class="workspace-header">
+                        <span class="workspace-badge" style="border-color: ${data.badgeColor}">${data.badge}</span>
+                        <h3 class="workspace-title">${data.title}</h3>
                     </div>
-                    <div class="project-body">
-                        <p class="project-desc">${data.desc}</p>
-                        
-                        <div class="project-terminal">
-                            <div class="terminal-prompt">> yasleb.dev: ~/${data.title.toLowerCase()}</div>
-                            <div class="terminal-code">> running: ${data.command}</div>
-                            <div class="terminal-code" style="color: var(--text-main); font-weight: bold; margin-top: 0.5rem;">${data.output}</div>
+                    <div class="workspace-body">
+                        <p class="workspace-desc">${data.desc}</p>
+                        <div class="workspace-terminal">
+                            <div class="prompt">yas.dev: ~/${data.title.toLowerCase()}</div>
+                            <div class="code">> ${data.command}</div>
+                            <div class="code" style="color: #faf9f6; margin-top: 0.4rem;">${data.output}</div>
                         </div>
                     </div>
-                    <div class="project-footer">
-                        <div class="project-techs">
+                    <div class="workspace-footer">
+                        <div class="workspace-techs">
                             ${techsHTML}
                         </div>
-                        <a href="${data.link}" target="_blank" class="btn btn-sub btn-project-link">Inspeccionar Código ↗</a>
                     </div>
                 `;
             }
 
-            // Listeners de pestañas
             tabs.forEach(tab => {
                 tab.addEventListener('click', () => {
                     tabs.forEach(t => t.classList.remove('active'));
                     tab.classList.add('active');
-                    loadProject(tab.dataset.project);
+                    displayProject(tab.dataset.project);
                 });
             });
 
-            // Cargar primer proyecto por defecto
-            loadProject('q-lit');
+            // Iniciar con primer proyecto
+            displayProject('q-lit');
         });
     </script>
 </body>
