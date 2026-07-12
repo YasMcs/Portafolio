@@ -761,6 +761,88 @@
                     </span>
                 `).join('');
 
+                let previewHTML = '';
+                if (key === 'q-lit') {
+                    previewHTML = `
+                        <div class="workspace-preview">
+                            <a href="https://www.q-lit.online/" target="_blank" class="preview-link-wrap" title="Visitar Q-LIT (Abre en nueva pestaña)">
+                                <div class="browser-mockup">
+                                    <div class="browser-bar">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                        <span class="browser-url">q-lit.online</span>
+                                    </div>
+                                    <div class="browser-content">
+                                        <video autoplay loop muted playsinline src="httpswww.q-lit.online.mp4" class="preview-video"></video>
+                                        <div class="preview-overlay">
+                                            <span>Visitar Sitio Web ↗</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    `;
+                } else if (key === 'itsupport') {
+                    previewHTML = `
+                        <div class="workspace-preview">
+                            <a href="https://it-support-front.vercel.app/" target="_blank" class="preview-link-wrap" title="Visitar ITSupport (Abre en nueva pestaña)">
+                                <div class="browser-mockup">
+                                    <div class="browser-bar">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                        <span class="browser-url">it-support-front.vercel.app</span>
+                                    </div>
+                                    <div class="browser-content">
+                                        <iframe src="https://it-support-front.vercel.app/" class="preview-iframe" loading="lazy"></iframe>
+                                        <div class="preview-overlay">
+                                            <span>Visitar Sitio Web ↗</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    `;
+                } else if (key === 'locus') {
+                    previewHTML = `
+                        <div class="workspace-preview">
+                            <div class="phone-mockup">
+                                <div class="phone-speaker"></div>
+                                <div class="phone-content">
+                                    <video autoplay loop muted playsinline src="locus.mp4" class="preview-video"></video>
+                                </div>
+                                <div class="phone-home-btn"></div>
+                            </div>
+                        </div>
+                    `;
+                } else if (key === 'aprendia') {
+                    previewHTML = `
+                        <div class="workspace-preview">
+                            <div class="browser-mockup">
+                                <div class="browser-bar">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                    <span class="browser-url">figma.com/file/AprendIA</span>
+                                </div>
+                                <div class="browser-content" style="background: #faf9f6; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 160px; gap: 0.8rem; border-radius: 0 0 11px 11px;">
+                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path><circle cx="12" cy="12" r="4"></circle></svg>
+                                    <span style="font-size: 0.8rem; font-weight: 700; color: var(--text-sub);">Ilustraciones & Vistas Figma</span>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    previewHTML = `
+                        <div class="workspace-terminal">
+                            <div class="prompt">yasleb.macias: ~/${data.title.toLowerCase()}</div>
+                            <div class="code">> ${data.command}</div>
+                            <div class="code" style="color: #faf9f6; margin-top: 0.4rem;">${data.output}</div>
+                        </div>
+                    `;
+                }
+
                 contentEl.innerHTML = `
                     <div class="workspace-header">
                         <span class="workspace-badge" style="border-color: ${data.badgeColor}">${data.badge}</span>
@@ -768,11 +850,7 @@
                     </div>
                     <div class="workspace-body">
                         <p class="workspace-desc">${data.desc}</p>
-                        <div class="workspace-terminal">
-                            <div class="prompt">yasleb.macias: ~/${data.title.toLowerCase()}</div>
-                            <div class="code">> ${data.command}</div>
-                            <div class="code" style="color: #faf9f6; margin-top: 0.4rem;">${data.output}</div>
-                        </div>
+                        ${previewHTML}
                     </div>
                     <div class="workspace-footer">
                         <div class="workspace-techs">
