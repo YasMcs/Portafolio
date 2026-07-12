@@ -558,13 +558,16 @@ header p.hero-desc {
     border-radius: 20px;
     background: var(--bg-white);
     box-shadow: var(--shadow-md);
-    overflow: hidden;
+    overflow: visible; /* Permitir que el panel de previsualización se desplace fuera de la card */
+    position: relative;
+    z-index: 2;
     min-height: 520px;
 }
 
 .workspace-sidebar {
     background: rgba(250, 249, 246, 0.6);
     border-right: 1px solid var(--color-border);
+    border-radius: 20px 0 0 20px; /* Mantener esquinas redondeadas individuales ya que quitamos overflow:hidden */
     padding: 1.5rem 1rem;
     display: flex;
     flex-direction: column;
@@ -632,6 +635,8 @@ header p.hero-desc {
     justify-content: space-between;
     height: 100%;
     min-height: 520px;
+    position: relative; /* Clave para el posicionamiento absoluto del panel de vista previa */
+    overflow: visible;  /* Permitir el slide-out fuera de la tarjeta */
 }
 
 .workspace-header {
@@ -662,10 +667,10 @@ header p.hero-desc {
 
 .workspace-body {
     flex-grow: 1;
-    display: grid;
-    grid-template-columns: 1.2fr 0.8fr;
-    gap: 2.5rem;
-    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    position: relative;
 }
 
 .workspace-desc {
@@ -989,6 +994,7 @@ footer {
 }
 
 /* --- MAQUETAS DE PREVISUALIZACIÓN DE PROYECTOS (MOCKUPS) --- */
+/* --- MAQUETAS DE PREVISUALIZACIÓN DE PROYECTOS (MOCKUPS) --- */
 .workspace-preview {
     width: 100%;
     display: flex;
@@ -996,19 +1002,108 @@ footer {
     align-items: center;
     position: relative;
     z-index: 5;
+    transition: var(--transition);
 }
 
 .browser-mockup {
     border: 1px solid var(--color-border);
-    border-radius: 12px;
+    border-radius: 14px;
     overflow: hidden;
     background: var(--bg-white);
-    box-shadow: var(--shadow-sm);
+    box-shadow: var(--shadow-md);
     transition: var(--transition);
     display: flex;
     flex-direction: column;
     width: 100%;
-    max-width: 380px;
+}
+
+/* Efecto slide-out en pantallas grandes (Desktop > 1200px) */
+@media (min-width: 1200px) {
+    .workspace-body.has-preview {
+        max-width: 90%;
+    }
+    
+    .workspace-body.has-preview .workspace-preview {
+        position: absolute;
+        left: 100%; /* Colocado a la derecha de la card */
+        top: 0;
+        width: 520px; /* Ancho ampliado para mayor legibilidad */
+        height: 325px;
+        padding-left: 2.5rem; /* Margen de separación de la card */
+        z-index: -1; /* Por detrás del fondo de la card */
+        opacity: 0;
+        transform: translateX(-160px) scale(0.92);
+        animation: slideOutPreview 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        pointer-events: auto;
+    }
+    
+    .workspace-body.has-preview .browser-mockup {
+        height: 100%;
+        box-shadow: 0 15px 40px rgba(31, 27, 38, 0.08);
+    }
+}
+
+@keyframes slideOutPreview {
+    0% {
+        opacity: 0;
+        transform: translateX(-160px) scale(0.92);
+    }
+    50% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+/* Pantallas medianas (Tablets / Laptops pequeñas entre 768px y 1200px) */
+@media (max-width: 1200px) and (min-width: 768px) {
+    .workspace-body.has-preview {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 2rem;
+        align-items: center;
+    }
+    
+    .workspace-body.has-preview .workspace-preview {
+        position: static;
+        width: 100%;
+        height: auto;
+        padding-left: 0;
+        z-index: 1;
+        opacity: 1;
+        transform: none;
+    }
+    
+    .workspace-body.has-preview .browser-mockup {
+        max-width: 440px;
+        box-shadow: var(--shadow-sm);
+    }
+}
+
+/* Pantallas pequeñas (Móviles < 768px) */
+@media (max-width: 768px) {
+    .workspace-body.has-preview {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    .workspace-body.has-preview .workspace-preview {
+        position: static;
+        width: 100%;
+        height: auto;
+        padding-left: 0;
+        z-index: 1;
+        opacity: 1;
+        transform: none;
+    }
+    
+    .workspace-body.has-preview .browser-mockup {
+        max-width: 100%;
+        box-shadow: var(--shadow-sm);
+    }
 }
 
 .browser-bar {
@@ -1065,7 +1160,7 @@ footer {
     width: 100%;
     height: 100%;
     border: none;
-    pointer-events: none; /* Para evitar interferir con el desplazamiento de la página */
+    pointer-events: none;
 }
 
 .preview-overlay {
@@ -1082,7 +1177,7 @@ footer {
     opacity: 0;
     transition: var(--transition);
     backdrop-filter: blur(2px);
-    border-radius: 0 0 11px 11px;
+    border-radius: 0 0 13px 13px;
 }
 
 .browser-mockup:hover .preview-overlay {
@@ -1098,59 +1193,5 @@ footer {
 .preview-link-wrap:hover .browser-mockup {
     transform: translateY(-3px);
     border-color: var(--color-primary-light);
-    box-shadow: var(--shadow-md);
-}
-
-/* Teléfono móvil en vertical */
-.phone-mockup {
-    border: 10px solid #1f1b26;
-    border-radius: 26px;
-    overflow: hidden;
-    background: #1f1b26;
-    box-shadow: var(--shadow-md);
-    position: relative;
-    width: 160px;
-    height: 280px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    transition: var(--transition);
-}
-
-.phone-mockup:hover {
-    transform: translateY(-3px) rotate(1deg);
-    box-shadow: var(--shadow-lg);
-}
-
-.phone-speaker {
-    width: 35px;
-    height: 4px;
-    background: #373340;
-    border-radius: 2px;
-    position: absolute;
-    top: 6px;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 10;
-}
-
-.phone-content {
-    flex-grow: 1;
-    width: 100%;
-    height: 100%;
-    background: #fbfbfd;
-    overflow: hidden;
-    position: relative;
-}
-
-.phone-home-btn {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    border: 1px solid #373340;
-    position: absolute;
-    bottom: 5px;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 10;
+    box-shadow: 0 8px 24px rgba(31, 27, 38, 0.06);
 }
