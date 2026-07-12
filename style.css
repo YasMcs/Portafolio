@@ -567,7 +567,7 @@ header p.hero-desc {
 
 @media (min-width: 1200px) {
     .projects-workspace.has-preview-active {
-        transform: translateX(-160px); /* Desplazar toda la card a la izquierda en pantallas grandes */
+        transform: translateX(-220px); /* Desplazar toda la card a la izquierda en pantallas grandes para liberar espacio */
     }
 }
 
@@ -1032,15 +1032,20 @@ footer {
     .workspace-body.has-preview .workspace-preview {
         position: absolute;
         left: 100%; /* Colocado a la derecha de la card */
-        top: 0;
-        width: 520px; /* Ancho ampliado para mayor legibilidad */
-        height: 325px;
-        padding-left: 2.5rem; /* Margen de separación de la card */
+        top: 10px;
+        width: 460px; /* Ajustado para encajar perfectamente en el viewport */
+        height: auto; /* Altura dinámica para alojar botones inferiores si existen */
+        min-height: 330px;
+        padding-left: 2rem; /* Margen de separación de la card */
         z-index: -1; /* Por detrás del fondo de la card */
         opacity: 0;
         transform: translateX(-160px) scale(0.92);
         animation: slideOutPreview 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
         pointer-events: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 0.8rem;
     }
     
     .workspace-body.has-preview .browser-mockup {
