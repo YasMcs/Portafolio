@@ -923,3 +923,67 @@ footer {
         font-size: 1.8rem;
     }
 }
+
+/* --- ANIMACIONES DEL GATO PROGRAMADOR (HERO VECTOR ART) --- */
+.cat-paw-l {
+    animation: typeLeft 0.25s infinite alternate ease-in-out;
+    transform-origin: center;
+}
+.cat-paw-r {
+    animation: typeRight 0.25s infinite alternate ease-in-out;
+    transform-origin: center;
+    animation-delay: 0.12s;
+}
+@keyframes typeLeft {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-4px) translateX(-1px); }
+}
+@keyframes typeRight {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-4px) translateX(1px); }
+}
+
+.cat-tail {
+    animation: tailWag 3s infinite alternate ease-in-out;
+    transform-origin: 35px 145px;
+}
+@keyframes tailWag {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(8deg); }
+}
+
+.cat-ear-l {
+    animation: earWiggleL 4s infinite alternate ease-in-out;
+    transform-origin: 60px 82px;
+}
+.cat-ear-r {
+    animation: earWiggleR 4s infinite alternate ease-in-out;
+    transform-origin: 140px 82px;
+    animation-delay: 1.5s;
+}
+@keyframes earWiggleL {
+    0%, 90% { transform: rotate(0deg); }
+    95% { transform: rotate(-5deg); }
+    100% { transform: rotate(0deg); }
+}
+@keyframes earWiggleR {
+    0%, 90% { transform: rotate(0deg); }
+    95% { transform: rotate(5deg); }
+    100% { transform: rotate(0deg); }
+}
+
+.code-line-1 {
+    animation: codeBlink 1.2s infinite ease-in-out;
+}
+.code-line-2 {
+    animation: codeBlink 1.6s infinite ease-in-out;
+    animation-delay: 0.3s;
+}
+.code-line-3 {
+    animation: codeBlink 2s infinite ease-in-out;
+    animation-delay: 0.6s;
+}
+@keyframes codeBlink {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+}

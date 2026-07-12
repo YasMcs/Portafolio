@@ -27,7 +27,7 @@
     <!-- PRELOADER MINIMALISTA -->
     <div id="preloader">
         <div class="preloader-content">
-            <div class="preloader-logo">yas.dev</div>
+            <div class="preloader-logo">Yasleb Macías</div>
             <div class="preloader-status" id="preloader-log">Cargando portafolio...</div>
             <div class="preloader-bar-track">
                 <div class="preloader-bar" id="preloader-bar"></div>
@@ -37,7 +37,7 @@
 
     <!-- NAVEGACIÓN -->
     <nav>
-        <a href="#" class="logo">yasleb.dev</a>
+        <a href="#" class="logo">Yasleb Macías</a>
         <ul>
             <li><a href="#about">sobre mí</a></li>
             <li><a href="#experience">trayectoria</a></li>
@@ -69,31 +69,56 @@
                 </div>
             </div>
 
-            <!-- Visual Abstracto Derecha -->
+            <!-- Visual Animado Gato Programador Derecha -->
             <div class="hero-visual-wrapper reveal reveal-delay-1">
-                <div class="hero-svg-card">
-                    <svg viewBox="0 0 200 200" width="100%" height="100%">
-                        <!-- Líneas finas abstractas (IT/Estructura) -->
-                        <line x1="20" y1="20" x2="180" y2="180" stroke="rgba(43, 39, 56, 0.05)" stroke-width="1.5" />
-                        <line x1="180" y1="20" x2="20" y2="180" stroke="rgba(43, 39, 56, 0.05)" stroke-width="1.5" />
+                <div class="hero-svg-card" style="display: flex; align-items: center; justify-content: center;">
+                    <svg viewBox="0 0 200 200" width="100%" height="100%" style="overflow: visible;">
+                        <!-- Fondo decorativo circular -->
+                        <circle cx="100" cy="100" r="85" fill="rgba(94, 168, 166, 0.08)" />
                         
-                        <!-- Bloque de desarrollo (Ecosistema Código) -->
-                        <rect x="35" y="45" width="130" height="110" rx="12" fill="none" stroke="var(--color-primary)" stroke-width="2" />
-                        <line x1="35" y1="75" x2="165" y2="75" stroke="var(--color-primary)" stroke-width="1.5" />
-                        
-                        <!-- Puntos simulando pestañas de código -->
-                        <circle cx="50" cy="60" r="4" fill="var(--color-pink)" />
-                        <circle cx="62" cy="60" r="4" fill="var(--color-yellow)" />
-                        <circle cx="74" cy="60" r="4" fill="var(--color-accent)" />
+                        <g class="animated-cat-group">
+                            <!-- Cola del gato -->
+                            <path class="cat-tail" d="M45 130 C20 110, 15 150, 30 160" fill="none" stroke="var(--color-primary)" stroke-width="8" stroke-linecap="round" />
+                            
+                            <!-- Cuerpo del gato -->
+                            <path d="M50 145 C50 95, 70 80, 100 80 C130 80, 150 95, 150 145 Z" fill="var(--color-primary)" stroke="#1f1b26" stroke-width="2.5" />
+                            
+                            <!-- Orejas -->
+                            <polygon class="cat-ear-l" points="60,82 50,60 72,75" fill="var(--color-primary)" stroke="#1f1b26" stroke-width="2.5" stroke-linejoin="round" />
+                            <polygon class="cat-ear-r" points="140,82 150,60 128,75" fill="var(--color-primary)" stroke="#1f1b26" stroke-width="2.5" stroke-linejoin="round" />
+                            
+                            <!-- Centro orejas (Rosa) -->
+                            <polygon points="62,79 56,66 70,74" fill="var(--color-pink)" />
+                            <polygon points="138,79 144,66 130,74" fill="var(--color-pink)" />
 
-                        <!-- Formas orgánicas de diseño/arte -->
-                        <path d="M110 90 C140 70, 160 110, 140 130 C120 150, 80 130, 110 90 Z" fill="rgba(94, 168, 166, 0.25)" />
-                        <circle cx="95" cy="115" r="30" fill="rgba(120, 111, 166, 0.2)" />
-                        
-                        <!-- Gráficas de vectores y nodos -->
-                        <circle cx="110" cy="90" r="3.5" fill="var(--bg-snow)" stroke="var(--color-accent)" stroke-width="2" />
-                        <circle cx="140" cy="130" r="3.5" fill="var(--bg-snow)" stroke="var(--color-primary)" stroke-width="2" />
-                        <line x1="110" y1="90" x2="140" y2="130" stroke="var(--color-primary)" stroke-width="1" stroke-dasharray="3 3" />
+                            <!-- Ojos -->
+                            <circle cx="85" cy="102" r="3.5" fill="#1f1b26" />
+                            <circle cx="115" cy="102" r="3.5" fill="#1f1b26" />
+
+                            <!-- Hocico blanco (Cheeks) -->
+                            <circle cx="94" cy="112" r="6" fill="#ffffff" />
+                            <circle cx="106" cy="112" r="6" fill="#ffffff" />
+                            <!-- Nariz rosa -->
+                            <polygon points="100,108 97,112 103,112" fill="var(--color-pink)" />
+                            <path d="M100 112 L100 115" stroke="#1f1b26" stroke-width="1.5" />
+
+                            <!-- Portátil -->
+                            <!-- Pantalla (Detrás de las manos) -->
+                            <path d="M110 145 L175 145 L190 105 L125 105 Z" fill="#1f1b26" stroke="var(--color-primary)" stroke-width="1.5" />
+                            <!-- Brillo de la pantalla / Código -->
+                            <polygon points="130,110 185,110 171,140 116,140" fill="#faf9f6" opacity="0.95" />
+                            <!-- Líneas de código simuladas que parpadean -->
+                            <line class="code-line-1" x1="126" y1="116" x2="157" y2="116" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round" />
+                            <line class="code-line-2" x1="124" y1="124" x2="167" y2="124" stroke="var(--color-primary)" stroke-width="2.5" stroke-linecap="round" />
+                            <line class="code-line-3" x1="122" y1="132" x2="150" y2="132" stroke="var(--color-pink)" stroke-width="2.5" stroke-linecap="round" />
+
+                            <!-- Base del teclado -->
+                            <path d="M85 145 L165 145 L180 162 L60 162 Z" fill="#1f1b26" stroke="#1f1b26" stroke-width="1" />
+                            
+                            <!-- Paws / Manitos escribiendo (Alternadas) -->
+                            <circle class="cat-paw-l" cx="102" cy="148" r="7" fill="#ffffff" stroke="#1f1b26" stroke-width="2" />
+                            <circle class="cat-paw-r" cx="138" cy="148" r="7" fill="#ffffff" stroke="#1f1b26" stroke-width="2" />
+                        </g>
                     </svg>
                 </div>
             </div>
@@ -109,13 +134,10 @@
             <div class="about-info reveal">
                 <h3>Aptitudes & Enfoque</h3>
                 <p>
-                    Estudiante de Ingeniería en Tecnologías de la Información con una formación técnica inicial en Informática. Mi enfoque está centrado en el Desarrollo Frontend y Full-Stack, aportando competencias en la arquitectura de componentes y diseño UI/UX.
+                    Estudiante de Ingeniería en Tecnologías de la Información con formación sólida como Técnica en Informática. Enfoque en el Desarrollo Frontend y Full-Stack, con experiencia en la arquitectura de componentes interactivos y diseño de interfaces UI/UX en Figma.
                 </p>
                 <p>
-                    Tengo experiencia coordinando flujos técnicos y resolviendo problemas de lógica, desde aplicaciones móviles con geolocalización hasta la integración de servicios de IA generativa y la gestión segura de bases de datos relacionales.
-                </p>
-                <p>
-                    Considero que el software debe ser una simbiosis de código eficiente y legibilidad visual, reduciendo la fatiga del usuario final a través de interfaces organizadas y ergonómicas.
+                    Capacidad para coordinar equipos técnicos en proyectos de desarrollo y resolver problemas de lógica de software, desde aplicaciones móviles con geolocalización hasta la integración de APIs de IA generativa y manejo controlado de bases de datos relacionales.
                 </p>
             </div>
 
@@ -137,7 +159,7 @@
                         <li class="contact-item">
                             <!-- Icono Mail SVG -->
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                            y.macias1802@gmail.com
+                            Y.MACIAS1802@GMAIL.COM
                         </li>
                     </ul>
                 </div>
@@ -165,7 +187,7 @@
                         </div>
                         <h4 class="timeline-title">Líder de Desarrollo Frontend e Integración — Q-LIT</h4>
                         <p class="timeline-desc">
-                            Co-diseñé un flujo de ejecución dual para procesar sentencias SQL sobre un servidor MySQL de pruebas usando transacciones de rollback automático para proteger la base de datos de producción (PostgreSQL). Integré la API de Gemini para la generación automática de ejercicios y construí la plataforma reactiva con Next.js y Tailwind CSS optimizada para evitar fatiga visual.
+                            Co-diseñé un flujo de ejecución dual que procesa sentencias SQL de alumnos en un servidor MySQL de prueba, utilizando transacciones con mysql2 (rollback) para evitar alteraciones en la base de datos principal de PostgreSQL. Implementé la comunicación con la API de Gemini para generar enunciados y objetivos personalizados basados en la configuración del docente, habilitando un sistema de retroalimentación en tiempo real por cada intento del estudiante. Construí la plataforma con Next.js y Tailwind CSS estructurando el código por componentes modulares y aplicando un diseño en Modo Oscuro adaptado para reducir la fatiga visual del usuario.
                         </p>
                     </div>
 
@@ -173,12 +195,12 @@
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-header">
-                            <span class="timeline-date">Enero 2026 - Abril 2026</span>
+                            <span class="timeline-date">Enero 2026 – Abril 2026</span>
                             <span class="timeline-company">UPChiapas</span>
                         </div>
                         <h4 class="timeline-title">Líder de Proyecto Frontend — ITSupport</h4>
                         <p class="timeline-desc">
-                            Coordiné las asignaciones y entregables del equipo para un gestor web de incidencias técnicas en múltiples dependencias. Maqueté la UI completa en React aplicando Tailwind CSS y estructurando componentes reutilizables con alta ergonomía visual.
+                            Coordinó las actividades y pendientes del equipo de desarrollo para la entrega de una plataforma web orientada a la gestión de incidencias técnicas en múltiples sucursales. Maqueté la interfaz completa del sistema en React con Tailwind CSS, aplicando una paleta de colores personalizada (tonos morados) enfocada en la ergonomía visual.
                         </p>
                     </div>
 
@@ -186,12 +208,12 @@
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-header">
-                            <span class="timeline-date">Enero 2026 - Abril 2026</span>
+                            <span class="timeline-date">Enero 2026 – Abril 2026</span>
                             <span class="timeline-company">UPChiapas</span>
                         </div>
                         <h4 class="timeline-title">Desarrollo Móvil y Liderazgo — Locus</h4>
                         <p class="timeline-desc">
-                            Programé el rastreo geolocalizado del dispositivo móvil en Kotlin (definiendo rangos de 50 metros para interacción histórica consumiendo la API de OpenStreetMap) y lideré la correcta integración con el backend basado en Node.js, Express y PostgreSQL.
+                            Programé la lógica en Kotlin para rastrear la ubicación actual del usuario mediante los permisos del dispositivo, definiendo un radio de 50 metros para desbloquear fichas históricas interactivas consumiendo la API de OpenStreetMap. Dirigió el equipo de desarrollo móvil asegurando la correcta integración de los componentes del frontend móvil con el backend en Node.js, Express y PostgreSQL.
                         </p>
                     </div>
 
@@ -199,12 +221,12 @@
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-header">
-                            <span class="timeline-date">Noviembre 2025 - Actualidad</span>
+                            <span class="timeline-date">Noviembre 2025 – Actualidad</span>
                             <span class="timeline-company">UPChiapas</span>
                         </div>
                         <h4 class="timeline-title">Diseñadora e Ilustradora Digital — Proyecto AprendIA</h4>
                         <p class="timeline-desc">
-                            Creación y exportación de ilustraciones vectoriales en Adobe Illustrator dedicadas al material interactivo y cuadernillos didácticos físicos de un programa infantil de alfabetización.
+                            Creé ilustraciones y dibujos digitales utilizando Adobe Illustrator enfocados en material visual didáctico para un programa de alfabetización. Diseñé recursos adaptados para la aplicación móvil y los cuadernillos físicos del proyecto, resolviendo la necesidad de material educativo personalizado. Adicionalmente, en este mes retorné al proyecto como maquetadora de vistas en Figma.
                         </p>
                     </div>
 
@@ -212,12 +234,12 @@
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-header">
-                            <span class="timeline-date">Septiembre 2025 - Diciembre 2025</span>
+                            <span class="timeline-date">Septiembre 2025 – Diciembre 2025</span>
                             <span class="timeline-company">UPChiapas</span>
                         </div>
                         <h4 class="timeline-title">Programadora y Diseñadora Web — Proyecto SICALI</h4>
                         <p class="timeline-desc">
-                            Dirección y maquetación web de un software de control escolar en Java y MySQL, mejorando significativamente los flujos de experiencia de usuario y organizando bases de datos relacionales.
+                            Lideré el desarrollo de un sistema de gestión escolar utilizando HTML, CSS, Java y MySQL para organizar y digitalizar la información de manera eficiente. Optimicé la interfaz de usuario (UX) y coordiné las tareas del equipo para asegurar la correcta entrega de los flujos de software bajo la asesoría docente.
                         </p>
                     </div>
 
@@ -225,12 +247,12 @@
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-header">
-                            <span class="timeline-date">Abril 2024 - Junio 2024</span>
+                            <span class="timeline-date">Abril 2024 – Junio 2024</span>
                             <span class="timeline-company">DIF Municipal Chiapa de Corzo</span>
                         </div>
-                        <h4 class="timeline-title">Desarrolladora de Software (Prácticas Profesionales)</h4>
+                        <h4 class="timeline-title">Desarrolladora de Software (Prácticas)</h4>
                         <p class="timeline-desc">
-                            Mantenimiento y estructuración de bases de datos administrativas en MySQL vía PhpMyAdmin. Asistí en la maquetación de vistas en VS Code para agilizar procesos internos del personal.
+                            Gestioné bases de datos en MySQL con PhpMyAdmin para mejorar el control administrativo de la institución. Colaboré en la maquetación del frontend en Microsoft Visual Studio Code para optimizar la usabilidad de las herramientas internas del personal.
                         </p>
                     </div>
 
@@ -239,11 +261,11 @@
                         <div class="timeline-dot"></div>
                         <div class="timeline-header">
                             <span class="timeline-date">Mayo 2024</span>
-                            <span class="timeline-company">Jornada del Conocimiento 2.4</span>
+                            <span class="timeline-company">ICTI</span>
                         </div>
-                        <h4 class="timeline-title">Desarrolladora de Hardware y Software (Prototipo de Robótica)</h4>
+                        <h4 class="timeline-title">Desarrolladora de Hardware/Software — Prototipo de Robótica</h4>
                         <p class="timeline-desc">
-                            Diseño lógico, cableado de sensores electrónicos y programación en C++ mediante Arduino IDE con piezas VEX bajo escenarios de competencia a tiempo controlado.
+                            Diseñé y programé prototipos funcionales basados en Arduino IDE, sensores y piezas VEX bajo un entorno de competencia de alta presión. Implementé la lógica de control y el cableado de componentes electrónicos logrando cumplir los objetivos técnicos de la jornada.
                         </p>
                     </div>
 
@@ -262,34 +284,34 @@
                             <span class="timeline-date">En Curso</span>
                             <span class="timeline-company">Suchiapa, México</span>
                         </div>
-                        <h4 class="timeline-title">Ingeniería en Tecnologías de la Información</h4>
-                        <p class="timeline-desc">Universidad Politécnica de Chiapas. Especialización en desarrollo moderno de aplicaciones de software e integración de servicios inteligentes.</p>
+                        <h4 class="timeline-title">Ingeniería en Tecnologías de la Información e Innovación Digital</h4>
+                        <p class="timeline-desc">Universidad Politécnica de Chiapas. Estudiante activa de ingeniería enfocada en desarrollo de software moderno, metodologías de trabajo en equipo e integración de servicios orientados a la web.</p>
                     </div>
 
                     <!-- Educación 2 -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-header">
-                            <span class="timeline-date">Graduación 2024</span>
+                            <span class="timeline-date">Egreso 2024</span>
                             <span class="timeline-company">Chiapa de Corzo, México</span>
                         </div>
                         <h4 class="timeline-title">Técnico en Informática</h4>
-                        <p class="timeline-desc">CONALEP Plantel 022. Bases fundamentales en lógica estructurada, mantenimiento preventivo de redes y modelado relacional de bases de datos.</p>
+                        <p class="timeline-desc">CONALEP Plantel 022. Formación técnica media superior con bases en lógica de programación, bases de datos relacionales y mantenimiento de sistemas informáticos.</p>
                     </div>
                 </div>
 
                 <h3 class="about-info h3" style="margin-bottom: 2rem; font-family: var(--font-display); font-size: 1.5rem;">Logros Destacados</h3>
                 <div class="about-cards-sidebar">
                     <div class="card-minimalist">
-                        <h4>Desarrollo de Landing Page</h4>
+                        <h4>Landing Page Personalizada</h4>
                         <p style="font-size: 0.95rem; color: var(--text-sub); line-height: 1.6;">
-                            Diseño y programación de un sitio web responsivo con HTML/CSS que implementa funciones asíncronas en JS nativo para desplegar contadores en tiempo real.
+                            Diseñé y desarrollé un sitio web responsivo utilizando HTML y CSS, implementando funciones de tiempo asíncronas en JavaScript puro para desplegar un contador regresivo en tiempo real.
                         </p>
                     </div>
                     <div class="card-minimalist">
-                        <h4>Competencia Lingüística</h4>
+                        <h4>Idiomas</h4>
                         <p style="font-size: 0.95rem; color: var(--text-sub); line-height: 1.6;">
-                            Español nativo e inglés básico. Capacidad de lectura rápida y comprensión de documentación técnica de software y APIs.
+                            Español (Nativo) e Inglés (Básico con capacidad de lectura y comprensión de documentación técnica de software).
                         </p>
                     </div>
                 </div>
@@ -349,6 +371,22 @@
                     <p>JavaScript (ES6+)</p>
                 </div>
             </div>
+
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-html5-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>Marcado</span>
+                    <p>HTML5</p>
+                </div>
+            </div>
+
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-css3-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>Estilos</span>
+                    <p>CSS3</p>
+                </div>
+            </div>
             
             <div class="skill-card-minimal">
                 <div class="skill-icon-box"><i class="devicon-react-original colored"></i></div>
@@ -396,6 +434,22 @@
                 <div class="skill-detail">
                     <span>API Framework</span>
                     <p>Express</p>
+                </div>
+            </div>
+
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></div>
+                <div class="skill-detail">
+                    <span>Arquitectura</span>
+                    <p>REST APIs</p>
+                </div>
+            </div>
+
+            <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-java-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>Lenguaje</span>
+                    <p>Java</p>
                 </div>
             </div>
 
@@ -450,6 +504,14 @@
             </div>
 
             <div class="skill-card-minimal">
+                <div class="skill-icon-box"><i class="devicon-illustrator-plain colored"></i></div>
+                <div class="skill-detail">
+                    <span>Diseño / Arte</span>
+                    <p>Illustrator</p>
+                </div>
+            </div>
+
+            <div class="skill-card-minimal">
                 <div class="skill-icon-box"><i class="devicon-postman-plain colored"></i></div>
                 <div class="skill-detail">
                     <span>Testing API</span>
@@ -470,7 +532,7 @@
     <!-- FOOTER -->
     <footer>
         <div class="footer-content">
-            <div class="footer-logo">yasleb.dev</div>
+            <div class="footer-logo">Yasleb Macías</div>
             <div class="footer-socials">
                 <a href="https://github.com/YasMcs" target="_blank" class="footer-social-btn" title="GitHub">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
@@ -542,27 +604,100 @@
 
             revealElements.forEach(el => revealObserver.observe(el));
 
-            // --- 3. PROYECTOS DATA & CONTROLADOR ---
+            // --- 3. FLOATING CODE PARTICLES CANVAS ---
+            const canvas = document.createElement('canvas');
+            canvas.id = 'particles-canvas';
+            canvas.style.position = 'fixed';
+            canvas.style.top = '0';
+            canvas.style.left = '0';
+            canvas.style.width = '100%';
+            canvas.style.height = '100%';
+            canvas.style.pointerEvents = 'none';
+            canvas.style.zIndex = '1';
+            canvas.style.opacity = '0.35';
+            document.body.appendChild(canvas);
+
+            const ctx = canvas.getContext('2d');
+            let width = canvas.width = window.innerWidth;
+            let height = canvas.height = window.innerHeight;
+
+            window.addEventListener('resize', () => {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+            });
+
+            const symbols = ['</>', '0', '1', '{}', '+', '[ ]', 'yas', 'figma', 'react', 'sql'];
+            const particles = [];
+            const maxParticles = 35;
+
+            class Particle {
+                constructor() {
+                    this.reset();
+                }
+                reset() {
+                    this.x = Math.random() * width;
+                    this.y = height + Math.random() * 100;
+                    this.speed = 0.2 + Math.random() * 0.5;
+                    this.fontSize = 9 + Math.random() * 6;
+                    this.text = symbols[Math.floor(Math.random() * symbols.length)];
+                    this.opacity = 0.03 + Math.random() * 0.12;
+                    this.color = Math.random() > 0.5 ? '120, 111, 166' : '59, 154, 156'; // Morado o Turquesa
+                    this.angle = Math.random() * Math.PI * 2;
+                    this.spin = -0.01 + Math.random() * 0.02;
+                }
+                update() {
+                    this.y -= this.speed;
+                    this.x += Math.sin(this.angle) * 0.15;
+                    this.angle += this.spin;
+                    if (this.y < -30) {
+                        this.reset();
+                    }
+                }
+                draw() {
+                    ctx.save();
+                    ctx.font = `bold ${this.fontSize}px monospace`;
+                    ctx.fillStyle = `rgba(${this.color}, ${this.opacity})`;
+                    ctx.fillText(this.text, this.x, this.y);
+                    ctx.restore();
+                }
+            }
+
+            for (let i = 0; i < maxParticles; i++) {
+                particles.push(new Particle());
+            }
+
+            function animateParticles() {
+                ctx.clearRect(0, 0, width, height);
+                particles.forEach(p => {
+                    p.update();
+                    p.draw();
+                });
+                requestAnimationFrame(animateParticles);
+            }
+            animateParticles();
+
+            // --- 4. PROYECTOS DATA & CONTROLADOR ---
             const projectData = {
                 'q-lit': {
-                    badge: 'Frontend & Integración IA',
+                    badge: 'Líder de Desarrollo Frontend e Integración',
                     title: 'Q-LIT',
                     badgeColor: 'var(--color-primary)',
-                    desc: 'Plataforma interactiva de laboratorios de bases de datos. Co-diseñé un flujo dual que procesa consultas SQL de alumnos en un servidor MySQL de pruebas mediante rollback automático para proteger la base de datos principal PostgreSQL. Integra la API de Gemini para la generación dinámica de retroalimentación.',
+                    desc: 'Co-diseñé un flujo de ejecución dual que procesa sentencias SQL de alumnos en un servidor MySQL de prueba, utilizando transacciones con mysql2 (rollback) para evitar alteraciones en la base de datos principal de PostgreSQL. Implementé la comunicación con la API de Gemini para generar enunciados y objetivos personalizados basados en la configuración del docente, habilitando un sistema de retroalimentación en tiempo real por cada intento del estudiante. Construí la plataforma con Next.js y Tailwind CSS estructurando el código por componentes modulares y aplicando un diseño en Modo Oscuro adaptado para reducir la fatiga visual del usuario.',
                     command: 'npm run dev',
                     output: 'Next.js 14 -> server listening on http://localhost:3000',
                     techs: [
                         { name: 'Next.js', icon: 'nextjs' },
                         { name: 'Tailwind CSS', icon: 'tailwindcss' },
                         { name: 'PostgreSQL', icon: 'postgresql' },
-                        { name: 'MySQL', icon: 'mysql' }
+                        { name: 'MySQL', icon: 'mysql' },
+                        { name: 'Node.js', icon: 'nodejs' }
                     ]
                 },
                 'itsupport': {
-                    badge: 'Liderazgo Frontend',
+                    badge: 'Líder de Proyecto Frontend',
                     title: 'ITSupport',
                     badgeColor: 'var(--color-accent)',
-                    desc: 'Sistema de control de incidencias técnicas en múltiples dependencias. Coordiné las actividades del equipo técnico y diseñé y maqueté la interfaz de usuario completa en React con Tailwind CSS bajo una paleta de colores ergonómica orientada a mitigar la fatiga visual.',
+                    desc: 'Coordinó las actividades y pendientes del equipo de desarrollo para la entrega de una plataforma web orientada a la gestión de incidencias técnicas en múltiples sucursales. Maqueté la interfaz completa del sistema en React con Tailwind CSS, aplicando una paleta de colores personalizada (tonos morados) enfocada en la ergonomía visual.',
                     command: 'npm start',
                     output: 'React App -> compilation successful. Port: 3000',
                     techs: [
@@ -572,34 +707,36 @@
                     ]
                 },
                 'locus': {
-                    badge: 'Desarrollo Móvil',
+                    badge: 'Desarrollo Móvil y Liderazgo',
                     title: 'Locus',
                     badgeColor: 'var(--color-pink)',
-                    desc: 'Aplicación móvil de turismo. Programación de la lógica en Kotlin para rastrear la geolocalización del dispositivo del usuario a un radio de 50 metros para habilitar datos culturales dinámicos mediante OpenStreetMap. Coordiné la integración con el backend de Node.js.',
+                    desc: 'Programó la lógica en Kotlin para rastrear la ubicación actual del usuario mediante los permisos del dispositivo, definiendo un radio de 50 metros para desbloquear fichas históricas interactivas consumiendo la API de OpenStreetMap. Dirigió el equipo de desarrollo móvil asegurando la correcta integración de los componentes del frontend móvil con el backend en Node.js, Express y PostgreSQL.',
                     command: 'gradlew assembleDebug',
                     output: 'Kotlin Compiler -> BUILD SUCCESSFUL in 14s',
                     techs: [
                         { name: 'Android Studio', icon: 'androidstudio' },
                         { name: 'Node.js', icon: 'nodejs' },
+                        { name: 'Express', icon: 'express' },
                         { name: 'PostgreSQL', icon: 'postgresql' }
                     ]
                 },
                 'aprendia': {
-                    badge: 'Ilustración Digital',
+                    badge: 'Diseñadora e Ilustradora Digital',
                     title: 'AprendIA',
                     badgeColor: 'var(--color-yellow)',
-                    desc: 'Material didáctico ilustrado para programas de alfabetización infantil. Creé y exporté ilustraciones digitales personalizadas utilizando Adobe Illustrator para su integración fluida en la app y cuadernillos de trabajo físicos del proyecto.',
-                    command: 'illustrator --export',
-                    output: 'Exporting vector art -> 12 vector boards exported successfully',
+                    desc: 'Creó ilustraciones y dibujos digitales utilizando Adobe Illustrator enfocados en material visual didáctico para un programa de alfabetización. Diseñé recursos adaptados para la aplicación móvil y los cuadernillos físicos del proyecto, resolviendo la necesidad de material educativo personalizado. Adicionalmente, actualmente en este mes retomó el proyecto como maquetadora de vistas en Figma.',
+                    command: 'illustrator --export && figma --sync',
+                    output: 'Exporting vector art -> Didactic components synced with Figma mockups',
                     techs: [
-                        { name: 'Figma', icon: 'figma' }
+                        { name: 'Figma', icon: 'figma' },
+                        { name: 'Illustrator', icon: 'illustrator' }
                     ]
                 },
                 'sicali': {
-                    badge: 'Desarrollo Full-Stack',
+                    badge: 'Programadora y Diseñadora Web',
                     title: 'SICALI',
                     badgeColor: 'var(--color-primary-light)',
-                    desc: 'Sistema de control escolar universitario. Lideré el desarrollo del portal web implementando flujos eficaces en HTML, CSS, Java y bases de datos MySQL, optimizando significativamente la experiencia del usuario y tiempos de carga.',
+                    desc: 'Lideró el desarrollo de un sistema de gestión escolar utilizando HTML, CSS, Java y MySQL para organizar y digitalizar la información de manera eficiente. Optimicé la interfaz de usuario (UX) y coordinó las tareas del equipo para asegurar la correcta entrega de los flujos de software bajo la asesoría docente.',
                     command: 'mvn spring-boot:run',
                     output: 'Spring Boot -> Application started on port 8080',
                     techs: [
@@ -632,7 +769,7 @@
                     <div class="workspace-body">
                         <p class="workspace-desc">${data.desc}</p>
                         <div class="workspace-terminal">
-                            <div class="prompt">yas.dev: ~/${data.title.toLowerCase()}</div>
+                            <div class="prompt">yasleb.macias: ~/${data.title.toLowerCase()}</div>
                             <div class="code">> ${data.command}</div>
                             <div class="code" style="color: #faf9f6; margin-top: 0.4rem;">${data.output}</div>
                         </div>
