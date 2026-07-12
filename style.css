@@ -562,6 +562,13 @@ header p.hero-desc {
     position: relative;
     z-index: 2;
     min-height: 520px;
+    transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.8s;
+}
+
+@media (min-width: 1200px) {
+    .projects-workspace.has-preview-active {
+        transform: translateX(-160px); /* Desplazar toda la card a la izquierda en pantallas grandes */
+    }
 }
 
 .workspace-sidebar {
@@ -670,7 +677,6 @@ header p.hero-desc {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
-    position: relative;
 }
 
 .workspace-desc {

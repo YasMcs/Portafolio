@@ -846,6 +846,13 @@
                         </div>
                     </div>
                 `;
+
+                const workspaceEl = document.querySelector('.projects-workspace');
+                if (hasPreview) {
+                    workspaceEl.classList.add('has-preview-active');
+                } else {
+                    workspaceEl.classList.remove('has-preview-active');
+                }
             }
 
             tabs.forEach(tab => {
